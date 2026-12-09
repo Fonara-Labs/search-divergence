@@ -1,0 +1,2927 @@
+[
+ {
+  "backend": "brave",
+  "query": "what is the model context protocol",
+  "ms": 619,
+  "urls": [
+   "modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+   "en.wikipedia.org/wiki/Model_Context_Protocol",
+   "anthropic.com/news/model-context-protocol",
+   "databricks.com/blog/what-is-model-context-protocol",
+   "ibm.com/think/topics/model-context-protocol",
+   "cloud.google.com/discover/what-is-model-context-protocol",
+   "codilime.com/blog/model-context-protocol-explained",
+   "descope.com/learn/post/mcp",
+   "stytch.com/blog/model-context-protocol-introduction",
+   "reddit.com/r/LLMDevs/comments/1jbqegg/model_context_protocol_mcp_clearly_explained"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is the model context protocol",
+  "ms": 201,
+  "urls": [
+   "modelcontextprotocol.io/docs/2025-03-26/getting-started/intro",
+   "anthropic.com/news/model-context-protocol",
+   "modelcontextprotocol.io/specification/2025-03-26",
+   "cloud.google.com/discover/what-is-model-context-protocol",
+   "hai.stanford.edu/what-is-model-context-protocol",
+   "modelcontextprotocol.io/docs/2025-11-25/learn/architecture",
+   "modelcontextprotocol.io/specification/2025-11-25/basic",
+   "huggingface.co/learn/mcp-course/en/unit1/key-concepts",
+   "claude.com/blog/what-is-model-context-protocol",
+   "vercel.com/docs/mcp"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is the model context protocol",
+  "ms": 353,
+  "urls": [
+   "databricks.com/blog/what-is-model-context-protocol",
+   "stytch.com/blog/model-context-protocol-introduction",
+   "anthropic.com/news/model-context-protocol",
+   "modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+   "cloud.google.com/discover/what-is-model-context-protocol",
+   "codilime.com/blog/model-context-protocol-explained",
+   "ibm.com/think/topics/model-context-protocol",
+   "reddit.com/r/LLMDevs/comments/1jbqegg/model_context_protocol_mcp_clearly_explained",
+   "youtube.com/watch",
+   "en.wikipedia.org/wiki/Model_Context_Protocol"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is the model context protocol",
+  "ms": 462,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is an mcp server",
+  "ms": 779,
+  "urls": [
+   "stackoverflow.blog/2026/05/08/no-dumb-questions-mcp",
+   "reddit.com/r/AskProgramming/comments/1lp0ncu/what_are_mcp_servers_exactly_what_market_are_they",
+   "modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts",
+   "reddit.com/r/mcp/comments/1jl10ne/is_mcp_really_that_good",
+   "k2view.com/blog/mcp-server",
+   "cloud.google.com/discover/what-is-model-context-protocol",
+   "inflectra.com/Ideas/Topic/Model-Context-Protocol.aspx",
+   "datadoghq.com/knowledge-center/mcp-server",
+   "truefoundry.com/blog/mcp-server",
+   "youtube.com/watch"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is an mcp server",
+  "ms": 435,
+  "urls": [
+   "modelcontextprotocol.io/docs/2025-06-18/learn/server-concepts",
+   "developers.openai.com/plugins/concepts/mcp-server",
+   "modelcontextprotocol.io/docs/2025-03-26/getting-started/intro",
+   "academy.claude.com/courses/introduction-to-model-context-protocol/introducing-mcp",
+   "modelcontextprotocol.io/specification/2025-06-18/server",
+   "cloudflare.com/learning/ai/mcp-client-and-server",
+   "modelcontextprotocol.org/docs/learn/server-concepts",
+   "huggingface.co/learn/mcp-course/en/unit1/key-concepts",
+   "docs.aws.amazon.com/prescriptive-guidance/latest/mcp-strategies/what-is-mcp.html",
+   "datadoghq.com/knowledge-center/mcp-server"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is an mcp server",
+  "ms": 2222,
+  "urls": [
+   "mcpservers.org/learn/what-is-an-mcp-server",
+   "truefoundry.com/blog/mcp-server",
+   "finance.yahoo.com/news/socradar-launches-mcp-server-110000141.html",
+   "medium.com/@harendra21/what-is-an-mcp-server-and-how-do-you-create-one-82dac2275fdd",
+   "phase2online.com/insights/explain-it-like-i-m-five-what-the-heck-is-an-mcp-server",
+   "modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts",
+   "testcollab.com/blog/introducing-testcollab-mcp-server",
+   "medium.com/@lakshayaggarwal9/whats-an-mcp-server-really-5761de9ca9a4",
+   "en.wikipedia.org/wiki/Model_Context_Protocol",
+   "cryptorank.io/news/feed/what-is-mcp-server-crypto"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is an mcp server",
+  "ms": 121,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is retrieval augmented generation",
+  "ms": 355,
+  "urls": [
+   "cloud.google.com/use-cases/retrieval-augmented-generation",
+   "aws.amazon.com/what-is/retrieval-augmented-generation",
+   "ibm.com/think/topics/retrieval-augmented-generation",
+   "reddit.com/r/explainlikeimfive/comments/1p39v3g/eli5_what_is_a_is_retrievalaugmented_generation",
+   "blogs.nvidia.com/blog/what-is-retrieval-augmented-generation",
+   "en.wikipedia.org/wiki/Retrieval-augmented_generation",
+   "databricks.com/blog/what-is-retrieval-augmented-generation",
+   "k2view.com/what-is-retrieval-augmented-generation",
+   "pinecone.io/learn/retrieval-augmented-generation",
+   "redhat.com/en/topics/ai/what-is-retrieval-augmented-generation"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is retrieval augmented generation",
+  "ms": 563,
+  "urls": [
+   "hai.stanford.edu/ai-definitions/what-is-rag",
+   "csrc.nist.gov/glossary/term/retrieval_augmented_generation",
+   "aws.amazon.com/what-is/retrieval-augmented-generation",
+   "research.ibm.com/blog/retrieval-augmented-generation-RAG",
+   "learn.microsoft.com/en-us/dotnet/ai/conceptual/rag",
+   "mckinsey.com/featured-insights/mckinsey-explainers/what-is-retrieval-augmented-generation-rag",
+   "nvidia.com/en-us/glossary/retrieval-augmented-generation",
+   "techtarget.com/news/What-is-retrieval-augmented-generation-RAG-in-AI/834555",
+   "web.stanford.edu/~jurafsky/slp3/11",
+   "rsna.org/news/2025/august/retrieval-augmented-generation"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is retrieval augmented generation",
+  "ms": 352,
+  "urls": [
+   "en.wikipedia.org/wiki/Retrieval-augmented_generation",
+   "databricks.com/blog/what-is-retrieval-augmented-generation",
+   "blogs.nvidia.com/blog/what-is-retrieval-augmented-generation",
+   "ibm.com/think/topics/retrieval-augmented-generation",
+   "cloud.google.com/use-cases/retrieval-augmented-generation",
+   "aws.amazon.com/what-is/retrieval-augmented-generation",
+   "youtube.com/watch",
+   "reddit.com/r/explainlikeimfive/comments/1p39v3g/eli5_what_is_a_is_retrievalaugmented_generation",
+   "technologyforlearners.com/what-is-retrieval-augmented-generation",
+   "technologyforlearners.com"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is retrieval augmented generation",
+  "ms": 119,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is context engineering",
+  "ms": 371,
+  "urls": [
+   "anthropic.com/research/effective-context-engineering-for-ai-agents",
+   "ibm.com/think/topics/context-engineering",
+   "youtube.com/watch",
+   "reddit.com/r/LLMDevs/comments/1o1uvq0/what_is_context_engineering_in_simple_terms",
+   "promptingguide.ai/guides/context-engineering-guide",
+   "medium.com/towards-generative-ai/what-is-context-engineering-and-why-is-everyone-talking-about-it-9138b8556af4",
+   "gartner.com/en/articles/context-engineering",
+   "elastic.co/search-labs/blog/context-engineering-vs-prompt-engineering",
+   "langchain.com/blog/the-rise-of-context-engineering",
+   "neo4j.com/blog/agentic-ai/what-is-context-engineering"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is context engineering",
+  "ms": 534,
+  "urls": [
+   "ibm.com/think/topics/context-engineering",
+   "anthropic.com/research/effective-context-engineering-for-ai-agents",
+   "arxiv.org/html/2507.13334",
+   "cloud.google.com/discover/ai-context-engineering",
+   "langchain.com/blog/context-engineering-for-agents",
+   "gartner.com/en/articles/context-engineering",
+   "microsoft.github.io/ai-agents-for-beginners/12-context-engineering",
+   "elastic.co/what-is/context-engineering",
+   "elastic.co/search-labs/blog/context-engineering-overview",
+   "pinecone.io/learn/context-engineering"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is context engineering",
+  "ms": 1925,
+  "urls": [
+   "intuitionlabs.ai/articles/what-is-context-engineering",
+   "atlan.com/know/what-is-context-engineering",
+   "leadiq.com/c/context-engineering/60f092c1b27cefd863fec53e",
+   "medium.com/gopenai/context-engineering-a-comprehensive-overview-a367ed6b2768",
+   "coursera.org/articles/context-engineering",
+   "ibm.com/think/topics/context-engineering",
+   "dev.to/thisismairaj/context-engineering-what-why-and-how-to-engineer-context-be9",
+   "langchain.com/blog/context-engineering-for-agents",
+   "datacamp.com/blog/context-engineering",
+   "atlan.com/know/context-engineering/context-engineering-for-rag-agents"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is context engineering",
+  "ms": 113,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is an ai agent",
+  "ms": 405,
+  "urls": [
+   "reddit.com/r/AI_Agents/comments/1kgruv2/what_even_is_an_ai_agent",
+   "cloud.google.com/discover/what-are-ai-agents",
+   "ibm.com/think/topics/ai-agents",
+   "zapier.com/blog/ai-agent",
+   "mckinsey.com/featured-insights/mckinsey-explainers/what-is-an-ai-agent",
+   "rafay.co/ai-and-cloud-native-blog/the-rise-of-ai-agents-from-zero-to-production",
+   "medium.com/data-science-collective/what-is-an-ai-agent-really-and-how-to-build-your-first-one-in-30-minutes-eb339510de2d",
+   "merriam-webster.com/dictionary/agent",
+   "community.openai.com/t/what-is-an-agent-lets-stop-the-speculations/1275910",
+   "ai.meta.com/learn/agentic-ai/what-are-ai-agents"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is an ai agent",
+  "ms": 478,
+  "urls": [
+   "cloud.google.com/discover/what-are-ai-agents",
+   "aws.amazon.com/what-is/ai-agents",
+   "hai.stanford.edu/ai-definitions/what-is-agentic-ai",
+   "en.wikipedia.org/wiki/AI_agent",
+   "ibm.com/think/topics/ai-agents",
+   "microsoft.com/en-us/copilot/ai-knowledge/what-is-an-ai-agent",
+   "mckinsey.org/featured-insights/mckinsey-explainers/what-is-an-ai-agent",
+   "developers.google.com/machine-learning/glossary/agent",
+   "technologyreview.com/2024/07/05/1094711/what-are-ai-agents",
+   "huggingface.co/learn/agents-course/en/unit1/what-are-agents"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is an ai agent",
+  "ms": 2077,
+  "urls": [
+   "langchain.com/blog/what-is-an-agent",
+   "aws.amazon.com/what-is/ai-agents",
+   "ai.meta.com/muse/what-are-ai-agents",
+   "cloud.google.com/discover/what-are-ai-agents",
+   "codica.com/blog/what-is-an-ai-agent-and-how-it-works",
+   "ibm.com/think/topics/ai-agents",
+   "reddit.com/r/AI_Agents/comments/1kgruv2/what_even_is_an_ai_agent",
+   "dynatrace.com/knowledge-base/ai-agent-observability",
+   "finance.yahoo.com/news/databricks-introduces-agent-bricks-ai-095208044.html",
+   "bbc.com/news/videos/cke8753nr7emo"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is an ai agent",
+  "ms": 117,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is the agentic web",
+  "ms": 654,
+  "urls": [
+   "cyclr.com/resources/ai/what-is-the-agentic-web",
+   "ricmac.org/2026/05/08/what-is-the-agentic-web",
+   "medium.com/data-science-collective/re-defining-the-agentic-web-cfeb49e0d4e7",
+   "nohacks.co/blog/what-is-the-agentic-web",
+   "spectrum.ieee.org/agentic-web",
+   "semrush.com/blog/the-agentic-web",
+   "almcorp.com/blog/agentic-web",
+   "cheq.ai/blog/the-agentic-web",
+   "thriveagency.com/news/what-is-the-agentic-web-and-why-does-it-matter-now",
+   "salespeak.ai/blog/agentic-web"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is the agentic web",
+  "ms": 492,
+  "urls": [
+   "web.dev/articles/ai-agents",
+   "spectrum.ieee.org/agentic-web",
+   "github.com/w3c/ai-web-impact/blob/main/agent-report.md",
+   "w3.org/2026/10/w3c-and-state-of-web-in-ai-era.html",
+   "arxiv.org/html/2506.10953",
+   "w3ctag.github.io/agentic-browsing-finding",
+   "arxiv.org/html/2507.21206",
+   "thenewstack.io/the-agentic-web-how-ai-agents-are-shaping-the-webs-future",
+   "ontology.works/what-is-the-agentic-web",
+   "youtube.com/watch"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is the agentic web",
+  "ms": 1308,
+  "urls": [
+   "cyclr.com/resources/ai/what-is-the-agentic-web",
+   "semrush.com/blog/the-agentic-web",
+   "medium.com/data-science-collective/re-defining-the-agentic-web-cfeb49e0d4e7",
+   "ricmac.org/2026/05/08/what-is-the-agentic-web",
+   "snowplow.io/blog/what-is-an-agentic-browser",
+   "paloaltonetworks.com/cyberpedia/what-are-agentic-browsers",
+   "spectrum.ieee.org/agentic-web",
+   "youtube.com/watch",
+   "agent-network-protocol.com/blogs/posts/agentic-web-difference",
+   "reddit.com/r/mcp/comments/1rv338m/im_convinced_the_agentic_web_is_coming_but_most"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is the agentic web",
+  "ms": 228,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is a vector database",
+  "ms": 362,
+  "urls": [
+   "pinecone.io/learn/vector-database",
+   "ibm.com/think/topics/vector-database",
+   "databricks.com/blog/what-is-vector-database",
+   "cloud.google.com/discover/what-is-a-vector-database",
+   "lakefs.io/blog/what-is-vector-databases",
+   "aws.amazon.com/what-is/vector-databases",
+   "outcomeschool.com/blog/how-does-a-vector-database-work",
+   "developers.cloudflare.com/vectorize/reference/what-is-a-vector-database",
+   "estuary.dev/blog/what-is-a-vector-database",
+   "oracle.com/database/vector-database"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is a vector database",
+  "ms": 467,
+  "urls": [
+   "cloud.google.com/discover/what-is-a-vector-database",
+   "learn.microsoft.com/en-us/data-engineering/playbook/solutions/vector-database",
+   "aws.amazon.com/what-is/vector-databases",
+   "en.wikipedia.org/wiki/Vector_database",
+   "techtarget.com/news/What-is-a-vector-database/842881",
+   "oracle.com/database/vector-database",
+   "mongodb.com/resources/basics/databases/vector-databases",
+   "pinecone.io/learn/vector-database",
+   "elastic.co/what-is/vector-database",
+   "learn.microsoft.com/en-us/azure/cosmos-db/vector-database"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is a vector database",
+  "ms": 1336,
+  "urls": [
+   "databricks.com/blog/what-is-vector-database",
+   "oracle.com/database/vector-database",
+   "cloud.google.com/discover/what-is-a-vector-database",
+   "weaviate.io/blog/what-is-a-vector-database",
+   "intersystems.com/resources/what-are-vector-databases-and-how-do-they-work",
+   "ibm.com/think/topics/vector-database",
+   "aws.amazon.com/what-is/vector-databases",
+   "developers.cloudflare.com/vectorize/reference/what-is-a-vector-database",
+   "pinecone.io/learn/vector-database",
+   "youtube.com/watch"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is a vector database",
+  "ms": 121,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is semantic search",
+  "ms": 636,
+  "urls": [
+   "cloud.google.com/discover/what-is-semantic-search",
+   "en.wikipedia.org/wiki/Semantic_search",
+   "elastic.co/what-is/semantic-search",
+   "geeksforgeeks.org/nlp/what-is-semantic-search",
+   "meilisearch.com/blog/semantic-search",
+   "slack.com/blog/productivity/semantic-search-explained-how-it-works-and-why-it-matters",
+   "singlestore.com/blog/a-complete-guide-to-semantic-search-for-beginners",
+   "medium.com/@derrickryangiggs/understanding-semantic-search-vector-embeddings-and-similarity-search-422bcb4a495b",
+   "bloomreach.com/en/blog/semantic-search-explained-in-5-minutes",
+   "parallel.ai/articles/what-is-semantic-search"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is semantic search",
+  "ms": 459,
+  "urls": [
+   "cloud.google.com/discover/what-is-semantic-search",
+   "elastic.co/what-is/semantic-search",
+   "technav.ieee.org/topic/semantic-search",
+   "journals.sagepub.com/doi/10.3233/ISU-190045",
+   "shopify.com/blog/semantic-search",
+   "pinecone.io/learn/semantic-search",
+   "coveo.com/blog/what-is-semantic-search",
+   "ibm.com/think/topics/vector-search",
+   "thoughtworks.com/en-us/insights/blog/generative-ai/Semantic-search-and-retrieval-using-transformers",
+   "semanticpartners.com/learn/what-is-semantic-search"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is semantic search",
+  "ms": 1246,
+  "urls": [
+   "en.wikipedia.org/wiki/Semantic_search",
+   "cloud.google.com/discover/what-is-semantic-search",
+   "medium.com/@derrickryangiggs/understanding-semantic-search-vector-embeddings-and-similarity-search-422bcb4a495b",
+   "mongodb.com/resources/basics/semantic-search",
+   "geeksforgeeks.org/nlp/what-is-semantic-search",
+   "singlestore.com/blog/a-complete-guide-to-semantic-search-for-beginners",
+   "slack.com/blog/productivity/semantic-search-explained-how-it-works-and-why-it-matters",
+   "elastic.co/docs/solutions/search/semantic-search",
+   "youtube.com/watch",
+   "cohere.com/llmu/what-is-semantic-search"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is semantic search",
+  "ms": 1022,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is llms.txt",
+  "ms": 345,
+  "urls": [
+   "llmstxt.org",
+   "reddit.com/r/SEO/comments/1myjyns/what_is_llmstxt_and_why_does_it_matter_for_your",
+   "semrush.com/blog/llms-txt",
+   "gitbook.com/blog/what-is-llms-txt",
+   "developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt",
+   "tryprofound.com/articles/what-is-llms-txt-guide",
+   "ahrefs.com/blog/what-is-llms-txt",
+   "neilpatel.com/blog/llms-txt-files-for-seo",
+   "support.wix.com/en/article/understanding-your-sites-llmstxt-file",
+   "zeo.org/resources/blog/what-is-llms-txt-file-and-what-does-it-do"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is llms.txt",
+  "ms": 448,
+  "urls": [
+   "llmstxt.org",
+   "answer.ai/posts/2024-09-03-llmstxt",
+   "llmstxt.org/llms.txt",
+   "searchengineland.com/llms-txt-proposed-standard-453676",
+   "ahrefs.com/blog/what-is-llms-txt",
+   "github.com/AnswerDotAI/llms-txt",
+   "searchengineland.com/guide/llms-txt",
+   "gitbook.com/blog/what-is-llms-txt",
+   "mintlify.com/blog/what-is-llms-txt",
+   "searchenginejournal.com/google-says-it-could-make-sense-to-use-noindex-header-with-llms-txt/551744"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is llms.txt",
+  "ms": 1145,
+  "urls": [
+   "ahrefs.com/blog/what-is-llms-txt",
+   "university.webflow.com/videos/optimize-your-site-for-llms-with-llms-txt",
+   "wix.com/studio/ai-search-lab/llms-txt",
+   "neilpatel.com/blog/llms-txt-files-for-seo",
+   "tryprofound.com/articles/what-is-llms-txt-guide",
+   "gitbook.com/blog/what-is-llms-txt",
+   "youtube.com/watch",
+   "semrush.com/blog/llms-txt",
+   "llmstxt.org",
+   "finance.yahoo.com/sectors/technology/articles/progeo-ai-research-finds-7-130500795.html"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is llms.txt",
+  "ms": 290,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is a system prompt",
+  "ms": 639,
+  "urls": [
+   "reddit.com/r/LocalLLaMA/comments/1hfcgol/what_exactly_is_a_system_prompt_how_different_is",
+   "promptlayer.com/glossary/system-prompt",
+   "ai.yale.edu/yales-ai-tools-and-resources/clarity-platform/system-prompts",
+   "coursiv.io/blog/what-is-a-system-prompt",
+   "help.flintk12.com/en/articles/9025167-what-is-a-system-prompt",
+   "regie.ai/blog/user-prompts-vs-system-prompts",
+   "medium.com/@adityaa9971/system-prompts-explained-what-they-are-how-they-work-and-how-to-write-them-properly-d91e3f611046",
+   "csrc.nist.gov/glossary/term/system_prompt",
+   "promptengineering.org/system-prompts-in-large-language-models",
+   "producttalk.org/glossary-ai-system-prompt"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is a system prompt",
+  "ms": 482,
+  "urls": [
+   "learn.microsoft.com/en-us/azure/foundry/openai/concepts/advanced-prompt-engineering",
+   "csrc.nist.gov/glossary/term/system_prompt",
+   "fluent2.microsoft.design/content-engineering/system-prompt-engineering",
+   "cloud.google.com/vertex-ai/generative-ai/docs/learn/prompts/system-instruction-introduction",
+   "learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/6-writing-prompts",
+   "ai.yale.edu/yales-ai-tools-and-resources/clarity-platform/system-prompts",
+   "developers.cloudflare.com/ai-search/configuration/retrieval/system-prompt",
+   "sanity.io/glossary/system-prompt",
+   "zeroentropy.dev/concepts/system-prompt",
+   "decagon.ai/glossary/what-is-a-system-prompt"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is a system prompt",
+  "ms": 1292,
+  "urls": [
+   "decagon.ai/glossary/what-is-a-system-prompt",
+   "regie.ai/blog/user-prompts-vs-system-prompts",
+   "help.flintk12.com/articles/what-is-a-system-prompt",
+   "medium.com/@adityaa9971/system-prompts-explained-what-they-are-how-they-work-and-how-to-write-them-properly-d91e3f611046",
+   "ai.yale.edu/yales-ai-tools-and-resources/clarity-platform/system-prompts",
+   "youtube.com/shorts/_uM9JVpEXww",
+   "csrc.nist.gov/glossary/term/system_prompt",
+   "youtube.com/shorts/2oNRrCtMvZ8",
+   "medium.com/@larry_6938/the-importance-of-system-prompts-for-llms-4b07a765b9a6",
+   "reddit.com/r/LocalLLaMA/comments/1hfcgol/what_exactly_is_a_system_prompt_how_different_is"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is a system prompt",
+  "ms": 114,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '400 Bad Request' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is an embedding model",
+  "ms": 753,
+  "urls": [
+   "reddit.com/r/LocalLLaMA/comments/1csenlc/what_is_an_embedding_model_and_how_is_it",
+   "ibm.com/think/topics/embedding",
+   "couchbase.com/blog/embedding-models",
+   "datarobot.com/blog/choosing-the-right-vector-embedding-model-for-your-generative-ai-use-case",
+   "geeksforgeeks.org/nlp/what-are-embedding-models",
+   "bentoml.com/blog/a-guide-to-open-source-embedding-models",
+   "coursera.org/articles/embedding-model",
+   "aws.amazon.com/what-is/embeddings-in-machine-learning",
+   "milvus.io/blog/how-to-choose-the-right-embedding-model-for-rag.md",
+   "youtube.com/watch"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is an embedding model",
+  "ms": 485,
+  "urls": [
+   "hai.stanford.edu/ai-definitions/what-are-embeddings",
+   "aws.amazon.com/what-is/embeddings",
+   "developers.google.com/machine-learning/crash-course/embeddings/embedding-space",
+   "ibm.com/think/architectures/rag-cookbook/embedding",
+   "nvidia.com/en-us/glossary/vector-database",
+   "mongodb.com/resources/basics/embedding-models",
+   "simonwillison.net/2023/Oct/23/embeddings",
+   "couchbase.com/blog/embedding-models",
+   "zvec.org/en/docs/db/concepts/vector-embedding",
+   "techtarget.com/ai/tip/Embedding-models-for-semantic-search-A-guide"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is an embedding model",
+  "ms": 1726,
+  "urls": [
+   "coursera.org/articles/embedding-model",
+   "couchbase.com/blog/embedding-models",
+   "geeksforgeeks.org/nlp/what-are-embedding-models",
+   "aws.amazon.com/what-is/embeddings-in-machine-learning",
+   "pinecone.io/learn/series/rag/embedding-models-rundown",
+   "splunk.com/en_us/blog/artificial-intelligence/embedding-models.html",
+   "ibm.com/think/topics/embedding",
+   "developers.google.com/machine-learning/crash-course/embeddings",
+   "reddit.com/r/LocalLLaMA/comments/1csenlc/what_is_an_embedding_model_and_how_is_it",
+   "youtube.com/watch"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is an embedding model",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is tool calling in llms",
+  "ms": 624,
+  "urls": [
+   "ibm.com/think/topics/tool-calling",
+   "blog.n8n.io/tool-calling-llm",
+   "medium.com/@yasir_siddique/tool-calling-for-llms-a-detailed-tutorial-a2b4d78633e2",
+   "truefoundry.com/glossary/llm-tool-calling",
+   "machinelearningmastery.com/mastering-llm-tool-calling-the-complete-framework-for-connecting-models-to-the-real-world",
+   "databricks.com/blog/what-is-tool-calling",
+   "martinuke0.github.io/posts/2026-01-07-the-anatomy-of-tool-calling-in-llms-a-deep-dive",
+   "towardsdatascience.com/tool-calling-explained-how-ai-agents-decide-what-to-do-next",
+   "spice.ai/learn/llm-tool-calling",
+   "newsletter.scalablethread.com/p/how-tool-calling-works-in-llms"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is tool calling in llms",
+  "ms": 493,
+  "urls": [
+   "developers.openai.com/api/docs/guides/function-calling",
+   "learn.microsoft.com/en-us/dotnet/ai/conceptual/calling-tools",
+   "ibm.com/think/topics/tool-calling",
+   "arxiv.org/html/2403.15452",
+   "huggingface.co/learn/agents-course/en/unit1/tools",
+   "developers.openai.com/api/docs/guides/tools",
+   "sanity.io/glossary/tool-calling",
+   "docs.scrimba.com/how-ai-works/tool-use",
+   "docs.mistral.ai/resources/cookbooks/concept-deep-dive-tokenization-tool_calling",
+   "github.com/NVIDIA/GenerativeAIExamples/tree/main/nemo/data-flywheel/tool-calling"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is tool calling in llms",
+  "ms": 1852,
+  "urls": [
+   "analyticsvidhya.com/blog/2024/08/tool-calling-in-llms",
+   "emergentmind.com/topics/tool-calling",
+   "myengineeringpath.dev/genai-engineer/tool-calling",
+   "machinelearningmastery.com/mastering-llm-tool-calling-the-complete-framework-for-connecting-models-to-the-real-world",
+   "geeksforgeeks.org/artificial-intelligence/function-calling-in-llms",
+   "martinuke0.github.io/posts/2026-01-07-the-anatomy-of-tool-calling-in-llms-a-deep-dive",
+   "composio.dev/content/ai-agent-tool-calling-guide",
+   "ibm.com/think/topics/tool-calling",
+   "aibuzz.blog/function-calling-tool-use-explained",
+   "medium.com/codex/langchain-tool-calling-explained-how-llms-use-tools-to-perform-tasks-6ad12e8eb995"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is tool calling in llms",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is a knowledge graph",
+  "ms": 714,
+  "urls": [
+   "ibm.com/think/topics/knowledge-graph",
+   "neo4j.com/blog/knowledge-graph/what-is-knowledge-graph",
+   "graphwise.ai/fundamentals/what-is-a-knowledge-graph",
+   "en.wikipedia.org/wiki/Knowledge_graph",
+   "splunk.com/en_us/blog/learn/knowledge-graphs.html",
+   "web.stanford.edu/class/cs520/2020/notes/What_is_a_Knowledge_Graph.html",
+   "esri.com/arcgis-blog/products/arcgis-enterprise/data-management/what-is-a-knowledge-graph",
+   "turing.ac.uk/research/interest-groups/knowledge-graphs",
+   "stardog.com/knowledge-graph",
+   "hai.stanford.edu/ai-definitions/what-is-a-knowledge-graph"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is a knowledge graph",
+  "ms": 533,
+  "urls": [
+   "ibm.com/think/topics/knowledge-graph",
+   "en.wikipedia.org/wiki/Knowledge_graph",
+   "hai.stanford.edu/ai-definitions/what-is-a-knowledge-graph",
+   "doi.org/10.1145/3447772",
+   "knowledgegraphs.org",
+   "romanolab.org/learn/knowledge-graphs",
+   "neo4j.com/blog/knowledge-graph/what-is-knowledge-graph",
+   "doi.org/10.1002/aaai.12033",
+   "isi.edu/results/publications/25814/what-is-a-knowledge-graph",
+   "doi.org/10.1609/aimag.v43i1.19119"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is a knowledge graph",
+  "ms": 1731,
+  "urls": [
+   "about.gitlab.com/topics/knowledge-graph",
+   "software.land/what-is-a-knowledge-graph",
+   "neo4j.com/blog/knowledge-graph/what-is-knowledge-graph",
+   "luigisbox.com/search-glossary/knowledge-graph",
+   "dataversity.net/data-concepts/what-is-a-knowledge-graph",
+   "ibm.com/think/topics/knowledge-graph",
+   "geeksforgeeks.org/data-analysis/what-is-a-knowledge-graph",
+   "web.stanford.edu/class/cs520/2020/notes/What_is_a_Knowledge_Graph.html",
+   "en.wikipedia.org/wiki/Knowledge_graph",
+   "graphwise.ai/fundamentals/what-is-a-knowledge-graph"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is a knowledge graph",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is prompt injection",
+  "ms": 505,
+  "urls": [
+   "ibm.com/think/topics/prompt-injection",
+   "en.wikipedia.org/wiki/Prompt_injection",
+   "reddit.com/r/explainlikeimfive/comments/1r7afeb/eli5_in_hacking_what_is_a_prompt_injection_attack",
+   "openai.com/index/prompt-injections",
+   "witness.ai/resources/understanding-prompt-injection",
+   "paloaltonetworks.com/cyberpedia/what-is-a-prompt-injection-attack",
+   "livingsecurity.com/support/mini-box-prompt-injection-attacks",
+   "genai.owasp.org/llmrisk/llm01-prompt-injection",
+   "promptlayer.com/glossary/prompt-injection",
+   "aiec.org.tw/en/news/-/asset_publisher/ixn9o9yiT8S9/content/%E4%BA%86%E8%A7%A3%E4%BD%95%E8%AC%82%E5%A4%A7%E5%9E%8B%E8%AA%9E%E8%A8%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E6%8F%90%E7%A4%BA%E6%B3%A8%E5%85%A5%E6%94%BB%E6%93%8A"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is prompt injection",
+  "ms": 466,
+  "urls": [
+   "openai.com/safety/prompt-injections",
+   "learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/prompt-injection",
+   "hai.stanford.edu/ai-definitions/what-is-prompt-injection",
+   "csrc.nist.gov/glossary/term/prompt%5Finjection",
+   "community.owasp.org/attacks/PromptInjection",
+   "ibm.com/think/topics/prompt-injection",
+   "en.wikipedia.org/wiki/Prompt_injection",
+   "isc.upenn.edu/security/LLM-guide",
+   "crowdstrike.com/en-us/cybersecurity-101/cyberattacks/prompt-injection",
+   "zscaler.com/zpedia/prompt-injection-attack"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is prompt injection",
+  "ms": 1433,
+  "urls": [
+   "en.wikipedia.org/wiki/Prompt_injection",
+   "openai.com/index/prompt-injections",
+   "ibm.com/think/topics/prompt-injection",
+   "trendmicro.com/en_gb/what-is/cyber-attack/types-of-cyber-attacks/prompt-injection.html",
+   "crowdstrike.com/en-us/blog/indirect-prompt-injection-attacks-hidden-ai-risks",
+   "genai.owasp.org/llmrisk/llm01-prompt-injection",
+   "reddit.com/r/explainlikeimfive/comments/1r7afeb/eli5_in_hacking_what_is_a_prompt_injection_attack",
+   "paloaltonetworks.com/cyberpedia/what-is-a-prompt-injection-attack",
+   "youtube.com/watch",
+   "docs.aws.amazon.com/prescriptive-guidance/latest/llm-prompt-engineering-best-practices/common-attacks.html"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is prompt injection",
+  "ms": 89,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "what is a reranker in search",
+  "ms": 624,
+  "urls": [
+   "mongodb.com/resources/basics/artificial-intelligence/reranking-models",
+   "pinecone.io/learn/series/rag/rerankers",
+   "reddit.com/r/Rag/comments/1j7fwuc/can_someone_explain_in_detail_how_a_reranker_works",
+   "outcomeschool.com/blog/how-does-a-reranker-work",
+   "theaiengineer.substack.com/p/what-is-a-reranker",
+   "zilliz.com/learn/what-are-rerankers-enhance-information-retrieval",
+   "zeroentropy.dev/articles/what-is-a-reranker-and-do-i-need-one",
+   "unite.ai/what-is-a-reranker-the-second-stage-model-that-improves-search-results",
+   "ultralytics.com/glossary/reranker",
+   "superlinked.com/glossary/what-is-a-reranker"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "exa",
+  "query": "what is a reranker in search",
+  "ms": 472,
+  "urls": [
+   "pinecone.io/learn/series/rag/rerankers",
+   "mongodb.com/resources/basics/artificial-intelligence/reranking-models",
+   "pinecone.io/learn/refine-with-rerank",
+   "docs.pinecone.io/guides/search/rerank-results",
+   "elastic.co/search-labs/blog/semantic-reranking-with-retrievers",
+   "zeroentropy.dev/concepts/reranker",
+   "sanity.io/glossary/reranking",
+   "elastic.co/docs/solutions/search/ranking/semantic-reranking",
+   "zeroentropy.dev/articles/what-is-a-reranker-and-do-i-need-one",
+   "docs.opensearch.org/latest/search-plugins/search-relevance/reranking-search-results"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "tavily",
+  "query": "what is a reranker in search",
+  "ms": 1566,
+  "urls": [
+   "zeroentropy.dev/articles/what-is-a-reranker-and-do-i-need-one",
+   "zeroentropy.dev/articles/what-is-a-reranker-and-do-i-need-one",
+   "medium.com/@avd.sjsu/rerankers-in-rag-2f784fc977f3",
+   "mongodb.com/resources/basics/artificial-intelligence/reranking-models",
+   "theaiengineer.substack.com/p/what-is-a-reranker",
+   "pinecone.io/learn/series/rag/rerankers",
+   "outcomeschool.com/blog/how-does-a-reranker-work",
+   "developer.nvidia.com/blog/how-using-a-reranking-microservice-can-improve-accuracy-and-costs-of-information-retrieval",
+   "cohere.com/blog/say-hello-to-precision-how-rerankers-and-embeddings-boost-search",
+   "reddit.com/r/Rag/comments/1j7fwuc/can_someone_explain_in_detail_how_a_reranker_works"
+  ],
+  "error": null,
+  "class": "discovery"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "what is a reranker in search",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "discovery"
+ },
+ {
+  "backend": "brave",
+  "query": "best search api for ai agents",
+  "ms": 223,
+  "urls": [
+   "firecrawl.dev/blog/best-search-tools-for-agents",
+   "vellum.ai/blog/best-web-search-apis-and-mcps-for-ai-agents",
+   "reddit.com/r/AI_Agents/comments/1pf9avo/whats_the_best_toolapi_for_web_search_in_an",
+   "scrapingbee.com/blog/best-ai-search-api",
+   "mastra.ai/articles/best-ai-agent-search-tools",
+   "firecrawl.dev/blog/best-web-search-apis",
+   "mintlify.com/library/best-technical-search-apis-for-ai-agents",
+   "braintrust.dev/articles/best-web-search-apis-mcps-ai-agents-2026",
+   "tinyfish.ai/blog/best-web-search-api-for-ai-agents",
+   "reddit.com/r/AI_Agents/comments/1wbla2n/the_best_web_search_apis_for_ai_in_2026"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best search api for ai agents",
+  "ms": 175,
+  "urls": [
+   "artificialanalysis.ai/agents/search-api",
+   "openbenchmarks.com/web-search/best-search-apis-and-mcps-for-ai-agents",
+   "guptadeepak.com/research/web-search-apis-ai-agents-2026",
+   "anchorterminal.com/best/search",
+   "arlenkumar.com/bench/leaderboards/web-search",
+   "openbenchmarks.com/web-search/best-web-search-api-for-ai-agents-for-deep-research",
+   "exa.ai/blog/best-ai-search-apis",
+   "ultrametric.ai/arena/ai-search-apis",
+   "octen.ai/guides/how-to-choose-a-web-search-api-for-ai-agents",
+   "agentpick.dev/rankings/best-search-apis-for-agents"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best search api for ai agents",
+  "ms": 100,
+  "urls": [
+   "dreaming.press/best/search-retrieval",
+   "thedatascientist.com/7-best-search-apis-for-ai-agents-2026",
+   "firecrawl.dev/blog/best-web-search-apis",
+   "mastra.ai/articles/best-ai-agent-search-tools",
+   "vellum.ai/blog/best-web-search-apis-and-mcps-for-ai-agents",
+   "medium.com/@fardeenxyz/8-web-search-apis-you-need-to-know-about-if-youre-building-ai-agents-3028aab6e43d",
+   "newscatcherapi.com/blog-posts/best-web-search-apis",
+   "browserbase.com/search",
+   "artificialanalysis.ai/agents/search-api",
+   "reddit.com/r/AI_Agents/comments/1pf9avo/whats_the_best_toolapi_for_web_search_in_an"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best search api for ai agents",
+  "ms": 93,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best mcp server registry",
+  "ms": 599,
+  "urls": [
+   "truefoundry.com/blog/best-mcp-registries",
+   "github.com/modelcontextprotocol/registry",
+   "registry.modelcontextprotocol.io",
+   "nordicapis.com/7-mcp-registries-worth-checking-out",
+   "metorial.com/for-ai-crawlers/best-mcp-registries-and-marketplaces",
+   "linklyhq.com/blog/mcp-server-directories",
+   "modelcontextprotocol.io/registry/about",
+   "github.com/mcp",
+   "medium.com/demohub-tutorials/17-top-mcp-registries-and-directories-explore-the-best-sources-for-server-discovery-integration-0f748c72c34a",
+   "mcpfinder.dev/best-mcp-servers-2026"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best mcp server registry",
+  "ms": 505,
+  "urls": [
+   "glama.ai",
+   "github.com/mcp",
+   "digitalapi.ai/blogs/mcp-registry",
+   "truefoundry.webflow.io/blog/best-mcp-registries",
+   "clawnewbie.com/reviews/best-mcp-server-directories-2026",
+   "dynomapper.com/blog/ai/mcp-server-directories",
+   "automationswitch.com/mcp",
+   "socketcat.com",
+   "mcphq.ai",
+   "skillful.sh/blog/mcp-server-registries-compared-smithery-glama-mcp-get-and-the-awesome-lists"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best mcp server registry",
+  "ms": 1341,
+  "urls": [
+   "truefoundry.com/blog/best-mcp-registries",
+   "jfrog.com/artifactory/mcp-registry",
+   "github.blog/ai-and-ml/github-copilot/meet-the-github-mcp-registry-the-fastest-way-to-discover-mcp-servers",
+   "konghq.com/blog/learning-center/what-is-an-mcp-registry",
+   "form.io/mcp-server-list-regulated-enterprise-developers",
+   "stacklok.com/registry",
+   "youtube.com/watch",
+   "github.com/modelcontextprotocol/registry",
+   "registry.modelcontextprotocol.io",
+   "reddit.com/r/mcp/comments/1mblk65/best_and_most_trustworthy_mcp_server_repositories"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best mcp server registry",
+  "ms": 89,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best vector database for rag",
+  "ms": 332,
+  "urls": [
+   "reddit.com/r/LangChain/comments/1mqp585/best_vector_db_for_production_ready_rag",
+   "zenml.io/blog/vector-databases-for-rag",
+   "pecollective.com/tools/best-vector-databases",
+   "medium.com/@mutahar789/optimizing-rag-a-guide-to-choosing-the-right-vector-database-480f71a33139",
+   "ibm.com/think/topics/rag-vector-database",
+   "youtube.com/watch",
+   "alphacorp.ai/blog/best-vector-databases-for-rag-2026-top-7-picks",
+   "medium.com/@vasanthancomrads/choosing-the-right-vector-database-for-rag-d9555b5205da",
+   "liveblocks.io/blog/whats-the-best-vector-database-for-building-ai-products",
+   "linkedin.com/pulse/most-powerful-vector-databases-multimodal-rag-systems-rishabh-tiwari-il1bc"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best vector database for rag",
+  "ms": 490,
+  "urls": [
+   "vdf.ai/blog/best-vector-database-for-rag",
+   "docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/choosing-an-aws-vector-database-for-rag-use-cases/choosing-an-aws-vector-database-for-rag-use-cases.pdf",
+   "databricks.com/blog/ai-database-solutions",
+   "zenml.io/blog/vector-databases-for-rag",
+   "datacamp.com/blog/the-top-5-vector-databases",
+   "1bench.dev/databases/vector",
+   "whichdb.com/use-case/rag",
+   "faun.dev/toolbox/compare-vector-databases",
+   "veprompts.com/reports/rag-systems-buyers-guide",
+   "bacancytechnology.com/insights/vector-db-for-rag"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best vector database for rag",
+  "ms": 1350,
+  "urls": [
+   "zenml.io/blog/vector-databases-for-rag",
+   "alphacorp.ai/blog/best-vector-databases-for-rag-2026-top-7-picks",
+   "pecollective.com/tools/best-vector-databases",
+   "pingcap.com/compare/best-vector-database",
+   "linkedin.com/pulse/choosing-right-vector-database-rag-debasish-deb-zf9if",
+   "medium.com/@mutahar789/optimizing-rag-a-guide-to-choosing-the-right-vector-database-480f71a33139",
+   "community.openai.com/t/best-vector-database-to-use-with-rag/615350",
+   "reddit.com/r/LangChain/comments/1mqp585/best_vector_db_for_production_ready_rag",
+   "cognee.ai/best-vector-database",
+   "ibm.com/think/topics/rag-vector-database"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best vector database for rag",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best web scraping api for llm agents",
+  "ms": 626,
+  "urls": [
+   "fast.io/resources/best-web-scraping-tools-ai-agents",
+   "context.dev/blog/top-10-web-scraping-apis-for-ai",
+   "scrapingbee.com/blog/best-ai-search-api",
+   "scrapfly.io/blog/posts/best-tools-for-ai-webscraping",
+   "reddit.com/r/AI_Agents/comments/1wbla2n/the_best_web_search_apis_for_ai_in_2026",
+   "olostep.com/blog/best-web-data-apis",
+   "fastcrw.com/blog/best-web-scraping-apis",
+   "firecrawl.dev",
+   "olostep.com/blog/best-web-scraping-apis",
+   "dexto.ai/blog/best-web-scraping-apis-for-ai-agents"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best web scraping api for llm agents",
+  "ms": 516,
+  "urls": [
+   "firecrawl.dev/scrape",
+   "serp.fast/guides/best-web-scraping-api-for-ai-agents",
+   "dexto.ai/blog/best-web-scraping-apis-for-ai-agents",
+   "context.dev/blog/best-web-crawling-apis-for-ai-agents-2026",
+   "fastcrw.com",
+   "monocrawl.com/compare/web-scraping-apis",
+   "context.dev/blog/top-10-web-scraping-apis-for-ai",
+   "data4ai.com/blog/tool-comparisons/best-llm-ready-web-scraping-apis",
+   "webclaw.io/blog/best-web-scraping-api-for-llms",
+   "firecrawl.dev/blog/best-web-scraping-api"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best web scraping api for llm agents",
+  "ms": 1401,
+  "urls": [
+   "alterlab.io/blog/best-web-scraping-apis-for-ai-agents-rag-in-2026",
+   "context.dev/blog/best-real-time-web-scraping-tools-for-ai-agents-2026",
+   "olostep.com/blog/best-web-data-apis",
+   "zenrows.com/blog/ai-web-scraping-tools",
+   "medium.com/@danushidk507/web-scrapping-with-ai-llm-5c0b8f85cbfa",
+   "brightdata.com/blog/ai/best-llm-scrapers",
+   "firecrawl.dev",
+   "youtube.com/watch",
+   "reddit.com/r/n8n/comments/1j56upc/seeking_advice_best_llm_for_web_scraping_social",
+   "scrapingbee.com/blog/best-ai-search-api"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best web scraping api for llm agents",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best llm for coding agents",
+  "ms": 586,
+  "urls": [
+   "onyx.app/best-llm-for-coding",
+   "mindstudio.ai/blog/best-open-source-llms-agentic-coding-2026",
+   "datacamp.com/blog/best-llm-for-coding",
+   "atomic.chat/blog/guides/best-local-llms-for-coding",
+   "benchlm.ai/coding",
+   "codingscape.com/blog/best-llms-for-coding-developer-favorites",
+   "vellum.ai/best-llm-for-coding",
+   "pinggy.io/blog/best_open_source_self_hosted_llms_for_coding",
+   "nexos.ai/blog/best-llm-for-coding",
+   "builder.io/blog/best-llms-for-coding"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best llm for coding agents",
+  "ms": 488,
+  "urls": [
+   "datacamp.com/blog/best-llm-for-coding",
+   "respan.ai/models/best/coding",
+   "ianlpaterson.com/ai/best-llm-for-agents",
+   "whichllm.together.ai/use-case/code/best-llms",
+   "devforth.io/models-for-code",
+   "vellum.ai/best-llm-for-coding",
+   "env.dev/ai/ai-model-comparison",
+   "genaibrief.com/models/best-llm-for-coding",
+   "tools.its-tahir.com/guides/choose-model-for-coding-agents",
+   "llmrun.dev/benchmark/llmrun-score/coding"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best llm for coding agents",
+  "ms": 1672,
+  "urls": [
+   "mindstudio.ai/blog/best-open-source-llms-agentic-coding-2026",
+   "atomic.chat/blog/guides/best-local-llms-for-coding",
+   "mastra.ai/articles/best-llm-for-coding",
+   "codingscape.com/blog/best-llms-for-coding-developer-favorites",
+   "vellum.ai/best-llm-for-coding",
+   "reddit.com/r/vibecoding/comments/1p2xrvi/best_llm_for_coding",
+   "onyx.app/best-llm-for-coding",
+   "youtube.com/watch",
+   "youtube.com/watch",
+   "prowe214.medium.com/agentic-coding-harnesses-a-comparison-4db34b87fd5c"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best llm for coding agents",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best embedding model for semantic search",
+  "ms": 616,
+  "urls": [
+   "meilisearch.com/blog/choosing-the-best-model-for-semantic-search",
+   "pecollective.com/tools/best-embedding-models",
+   "maximem.ai/blog/best-embedding-models-2026",
+   "bentoml.com/blog/a-guide-to-open-source-embedding-models",
+   "supermemory.ai/blog/best-open-source-embedding-models-benchmarked-and-ranked",
+   "milvus.io/ai-quick-reference/what-embedding-models-work-best-for-semantic-search",
+   "reddit.com/r/LangChain/comments/1blfg7i/what_is_the_current_best_embedding_model_for",
+   "beam.cloud/blog/best-embedding-models",
+   "openxcell.com/blog/best-embedding-models",
+   "greennode.ai/blog/best-embedding-models-for-rag"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best embedding model for semantic search",
+  "ms": 491,
+  "urls": [
+   "techtarget.com/news/Embedding-models-for-semantic-search-A-guide/834590",
+   "ar5iv.labs.arxiv.org/html/2607.23507",
+   "qdrant.tech/documentation/search-patterns/choose-embedding-model",
+   "semantic.io/insights/vector-search-enterprise-guide-2026",
+   "meilisearch.com/blog/choosing-the-best-model-for-semantic-search",
+   "ishwarj.com/_content/books/rag-first-principles/25-choosing-an-embedding-model.md",
+   "agentset.ai/embeddings",
+   "openrouter.ai/blog/insights/best-embedding-models-2026",
+   "tigerdata.com/blog/finding-the-best-open-source-embedding-model-for-rag",
+   "app.ailog.fr/en/blog/guides/dense-retrieval-guide"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best embedding model for semantic search",
+  "ms": 3508,
+  "urls": [
+   "myscale.com/blog/best-embedding-models-semantic-search-comparison",
+   "myscale.com/blog/best-embedding-models-semantic-search-comparison",
+   "greennode.ai/blog/best-embedding-models-for-rag",
+   "meilisearch.com/blog/choosing-the-best-model-for-semantic-search",
+   "blog.meilisearch.com/choosing-the-best-model-for-semantic-search",
+   "pecollective.com/tools/best-embedding-models",
+   "medium.com/@derrickryangiggs/understanding-semantic-search-vector-embeddings-and-similarity-search-422bcb4a495b",
+   "techtarget.com/news/Embedding-models-for-semantic-search-A-guide/834590",
+   "pinecone.io/learn/series/rag/embedding-models-rundown",
+   "reddit.com/r/Rag/comments/1nro65j/opensource_embedding_models_which_ones_the_best"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best embedding model for semantic search",
+  "ms": 89,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best open source search engine",
+  "ms": 625,
+  "urls": [
+   "reddit.com/r/degoogle/comments/1kun5sp/open_source_search_engines",
+   "github.com/mwmbl/mwmbl",
+   "alternativeto.net/software/google-search",
+   "linuxlinks.com/searchengines",
+   "typesense.org",
+   "dev.to/swirl/7-open-source-search-engines-for-your-enterprise-and-startups-you-must-know-4504",
+   "seosandwitch.com/open-source-search-engines",
+   "en.wikipedia.org/wiki/List_of_search_engines",
+   "magendoo.ro/insights/top-20-open-source-search-engines-product-discovery-ecommerce",
+   "opensourcetools.org/category/search-engine"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best open source search engine",
+  "ms": 486,
+  "urls": [
+   "shortlisted.tools/best/search-engines",
+   "faun.dev/toolbox/compare-open-source-search-engines",
+   "ossalt.com/guides/best-open-source-search-engines-2026",
+   "opensearch.org",
+   "opensourcereviews.github.io/searchengine/index.html",
+   "zairalabs.ai/guide/guides/open-source-search-engine",
+   "c17.io/best/search-engines",
+   "argusic.com/best/search-engines",
+   "awweso.me/search-engines",
+   "selfhostatlas.com/self-host/category/search-engine"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best open source search engine",
+  "ms": 1445,
+  "urls": [
+   "youtube.com/watch",
+   "seosandwitch.com/open-source-search-engines",
+   "how2shout.com/tools/top-best-open-source-search-engine-software-enterprises.html",
+   "how2shout.com",
+   "github.com/mwmbl/mwmbl",
+   "reddit.com/r/degoogle/comments/1kun5sp/open_source_search_engines",
+   "en.wikipedia.org/wiki/List_of_search_engines",
+   "typesense.org",
+   "opensearch.org",
+   "pcmag.com/picks/dont-just-google-it-smarter-search-engines-to-try"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best open source search engine",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best agent framework for production",
+  "ms": 607,
+  "urls": [
+   "reddit.com/r/AI_Agents/comments/1kjowzp/whats_the_best_framework_for_productiongrade_ai",
+   "pub.towardsai.net/top-ai-agent-frameworks-in-2026-a-production-ready-comparison-7ba5e39ad56d",
+   "reddit.com/r/AI_Agents/comments/1r1yfkr/best_agentic_framework_for_production",
+   "langchain.com/resources/ai-agent-frameworks",
+   "reddit.com/r/AI_Agents/comments/1uzuc6j/whats_the_best_framework_for_productiongrade_ai",
+   "firecrawl.dev/blog/best-open-source-agent-frameworks",
+   "ayautomate.com/blog/best-multi-agent-frameworks",
+   "blog.jetbrains.com/pycharm/2026/06/top-agentic-frameworks-for-building-applications-2026",
+   "workflowbuilder.io/blog/best-ai-agent-frameworks",
+   "shakudo.io/blog/top-9-ai-agent-frameworks"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best agent framework for production",
+  "ms": 515,
+  "urls": [
+   "docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-frameworks/comparing-agentic-ai-frameworks.html",
+   "langchain.com/resources/ai-agent-frameworks",
+   "splunk.com/en_us/blog/learn/agent-frameworks.html",
+   "vercel.com/i/ai-agent-frameworks",
+   "botonomy.ai/blog/agentic-ai/best-ai-agent-framework",
+   "answers.databricks.com/best-ai-agent-framework-how-to-choose",
+   "dataiku.com/blog/ai-agent-frameworks",
+   "alicelabs.ai/en/insights/open-source-ai-agent-frameworks-comparison-2026",
+   "agentopsguide.com/ai-agent-frameworks",
+   "workflowbuilder.io/blog/best-ai-agent-frameworks"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best agent framework for production",
+  "ms": 1408,
+  "urls": [
+   "pub.towardsai.net/top-ai-agent-frameworks-in-2026-a-production-ready-comparison-7ba5e39ad56d",
+   "workflowbuilder.io/blog/best-ai-agent-frameworks",
+   "langchain.com/resources/ai-agent-frameworks",
+   "lindy.ai/blog/ai-agent-frameworks",
+   "moxo.com/blog/agentic-ai-framework-comparison",
+   "reddit.com/r/AI_Agents/comments/1r1yfkr/best_agentic_framework_for_production",
+   "youtube.com/watch",
+   "diagrid.io/blog/building-production-ready-ai-agents-what-your-framework-needs",
+   "quora.com/Which-AI-frameworks-are-the-most-scalable-for-AI-agents",
+   "domo.com/learn/article/ai-agent-frameworks"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best agent framework for production",
+  "ms": 89,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best observability tool for ai agents",
+  "ms": 590,
+  "urls": [
+   "arize.com/blog/best-ai-observability-tools-for-autonomous-agents-in-2026",
+   "confident-ai.com/knowledge-base/compare/best-ai-agent-observability-tools-2026",
+   "braintrust.dev/articles/best-ai-observability-tools-2026",
+   "langchain.com/resources/llm-observability-tools",
+   "mlflow.org/top-5-agent-observability-tools",
+   "splunk.com/en_us/blog/learn/best-agent-observability-platforms.html",
+   "comet.com/site/blog/ai-observability-tools",
+   "augmentcode.com/tools/best-ai-agent-observability-tools",
+   "laminar.sh/article/top-6-agent-observability-platforms",
+   "latitude.so/blog/best-ai-agent-observability-tools-2026-comparison"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best observability tool for ai agents",
+  "ms": 490,
+  "urls": [
+   "mlflow.org/top-5-agent-observability-tools",
+   "langchain.com/resources/llm-observability-tools",
+   "middleware.io/blog/best-ai-agent-observability-tools",
+   "splunk.com/en_us/blog/learn/best-agent-observability-platforms.html",
+   "answers.databricks.com/ai-observability-software-2026",
+   "amplitude.com/compare/best-ai-observability-tools",
+   "mintlify.com/library/best-ai-observability-tools",
+   "braintrust.dev/articles/best-ai-agent-observability-tools-2026",
+   "answers.databricks.com/open-source-llm-observability-tool",
+   "getorchestra.io/guides/agent-observability-tools"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best observability tool for ai agents",
+  "ms": 1378,
+  "urls": [
+   "augmentcode.com/tools/best-ai-agent-observability-tools",
+   "latitude.so/blog/ai-agent-observability-tools-developer-comparison-guide-2026-devto",
+   "azure.microsoft.com/en-us/blog/agent-factory-top-5-agent-observability-best-practices-for-reliable-ai",
+   "metoro.io/blog/best-observability-tools-with-ai",
+   "honeycomb.io/blog/best-ai-observability-tools",
+   "splunk.com/en_us/blog/learn/best-agent-observability-platforms.html",
+   "medium.com/online-inference/mastering-ai-agent-observability-a-comprehensive-guide-b142ed3604b1",
+   "confident-ai.com/knowledge-base/compare/10-llm-observability-tools-to-evaluate-and-monitor-ai-2026",
+   "datadoghq.com/products/ai/agent-observability",
+   "reddit.com/r/AI_Agents/comments/1rfrvcw/whats_your_honest_tier_list_for_agent"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best observability tool for ai agents",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best browser automation tool for agents",
+  "ms": 624,
+  "urls": [
+   "browser-use.com/posts/browser-automation-tools",
+   "browserless.io/blog/browser-automation-tools",
+   "skyvern.com/blog/best-free-open-source-browser-automation-tools-in-2025",
+   "browseract.com/blog/best-browser-automation-for-ai-agents",
+   "gumloop.com/blog/browser-automation-tools",
+   "thunderbit.com/blog/top-browser-automation-tools",
+   "dexto.ai/blog/best-browser-automation-tools-for-ai-agents",
+   "usecarly.com/blog/ai-browser-automation-tools",
+   "browser-use.com",
+   "firecrawl.dev/blog/best-browser-agents"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best browser automation tool for agents",
+  "ms": 460,
+  "urls": [
+   "ryanalberts.github.io/best-of-Agent-Harnesses/compare/browser-agents",
+   "lite.ego.app/article/best-browser-automation-agents",
+   "context.dev/blog/best-browser-agents-2026",
+   "toolfitly.com/best/let-an-agent-control-a-browser",
+   "firecrawl.dev/blog/best-browser-agents",
+   "howmakersbuild.com/tasks/browser-agents",
+   "futurepicker.com/en/ai-browser-automation-browser-use-stagehand-skyvern-playwright-2026-en",
+   "modernqacourse.com/docs/en/01-agent-skills-browser-automation/07-competitive-landscape/01-tool-comparison-matrix",
+   "top-mcps.com/guides/best-mcps-for-browser-automation",
+   "browser-use.com/posts/browser-automation-tools"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best browser automation tool for agents",
+  "ms": 1522,
+  "urls": [
+   "brightdata.com/blog/ai/best-agent-browsers",
+   "github.com/angrykoala/awesome-browser-automation",
+   "dexto.ai/blog/best-browser-automation-tools-for-ai-agents",
+   "mastra.ai/blog/best-ai-agent-browser-platforms",
+   "youtube.com/watch",
+   "skyvern.com/blog/best-free-open-source-browser-automation-tools-in-2025",
+   "firecrawl.dev/blog/best-browser-agents",
+   "browserless.io/blog/browser-automation-tools",
+   "browser-use.com",
+   "reddit.com/r/AI_Agents/comments/1s2crma/best_web_browser_agent_in_2026"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best browser automation tool for agents",
+  "ms": 89,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best crm for a 10-person startup",
+  "ms": 731,
+  "urls": [
+   "reddit.com/r/CRM/comments/1ncf59q/whats_the_best_crm_for_an_early_stage",
+   "quickbase.com/blog/best-crm-for-startups-small-business",
+   "crm.org/crmland/best-crm-for-startups",
+   "zapier.com/blog/best-crms-for-small-business",
+   "techradar.com/best/the-best-crm-for-startups",
+   "slack.com/blog/crm/best-crms-for-startups",
+   "reddit.com/r/SaaS/comments/1q5isq0/best_crm_for_a_startup_under_10_people",
+   "forbes.com/advisor/business/software/best-crm-small-business",
+   "monday.com/blog/crm-and-sales/crm-for-start-ups",
+   "blog.salesflare.com/best-crm-for-startups"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best crm for a 10-person startup",
+  "ms": 508,
+  "urls": [
+   "twilead.com/whats-the-best-crm-for-a-10person-sales-team",
+   "monday.com/blog/crm-and-sales/crm-for-start-ups",
+   "startupik.com/best-crm-tools-for-small-teams-under-10-people",
+   "pipedrive.com/en/blog/best-crm-software",
+   "realcostlabs.com/best-crm-for-startups",
+   "blog.hubspot.com/sales/startup-crm",
+   "communities.stackinsight.net/community/crm-pricing-contracts/best-crm-for-a-10-person-startup-on-a-strict-budget",
+   "fluidcrm.io/blog/best-crm-for-small-sales-teams",
+   "aistackguides.com/blog/cheapest-ai-crm-for-startups",
+   "quickbase.com/blog/best-crm-for-startups-small-business"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best crm for a 10-person startup",
+  "ms": 1739,
+  "urls": [
+   "bestcrmforstartups.com/crm-software",
+   "blog.salesflare.com/best-crm-for-startups",
+   "ottokit.com/blog/best-crm-for-startups",
+   "croclub.com/tools/best-crm-software-startups",
+   "folk.app/articles/best-crms-software-for-startups",
+   "crm.org/crmland/best-crm-for-startups",
+   "saascrmreview.com/best-crm-for-startups",
+   "delveant.com/blog/crm-for-startups-services",
+   "upliftgtm.com/blog/best-crm-for-startups",
+   "saasworthy.com/blog/best-crm-software-for-startups"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best crm for a 10-person startup",
+  "ms": 89,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best payment api for ai agents",
+  "ms": 606,
+  "urls": [
+   "fast.io/resources/best-payment-apis-ai-agents",
+   "dodopayments.com/blogs/best-payment-api-ai-agents",
+   "nevermined.ai/blog/api-providers-accept-ai-agent-payments",
+   "pinkwallet.com/agentic/learn/best-payment-apis-for-ai-agents",
+   "blockchain0x.com/lp/best-payment-api-for-ai-agents",
+   "techbullion.com/best-payouts-apis-for-ai-agents-paying-creators-and-contractors-programmatically-2026",
+   "nevermined.ai/blog/best-platforms-agent-payments",
+   "clirank.dev/best/apis/payments-and-commerce",
+   "nevermined.ai/blog/ai-agent-pay-as-you-go",
+   "agentnativeregistry.com/best-payment-tools-for-agents"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best payment api for ai agents",
+  "ms": 478,
+  "urls": [
+   "pinkwallet.com/agentic/learn/best-payment-apis-for-ai-agents",
+   "anchorterminal.com/best/payment-platforms",
+   "fast.io/resources/best-payment-apis-ai-agents",
+   "ultrametric.ai/arena/payments",
+   "clirank.dev/best/apis/finance-and-payments",
+   "agentgid.com/apis/payments",
+   "evalsreview.com/best/payment-apis-for-ai-agents",
+   "dodopayments.com/blogs/best-payment-api-ai-agents",
+   "nevermined.ai/blog/api-providers-accept-ai-agent-payments",
+   "hypawave.com/blog/best-payment-platforms-for-autonomous-ai-agents-2026"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best payment api for ai agents",
+  "ms": 1531,
+  "urls": [
+   "nevermined.ai/blog/api-providers-accept-ai-agent-payments",
+   "crossmint.com/learn/ai-agent-payments",
+   "swytchcode.com/content/best-platforms-payment-agents",
+   "nuvei.com/posts/evaluating-payment-gateways-for-ai-agent-purchases-and-autonomous-commerce",
+   "inyoglobal.com/news/ai-agent-commerce-payment-processing",
+   "lumanu.com/blog/best-payouts-apis-for-ai-agents-paying-creators-and-contractors-programmatically-(2026)",
+   "reddit.com/r/AI_Agents/comments/1idxjv0/were_building_payments_api_for_ai_agents_need",
+   "youtube.com/watch",
+   "aws.amazon.com/blogs/industries/agentic-payments-the-next-evolution-in-the-payments-value-chain",
+   "stripe.com/blog/giving-agents-the-ability-to-pay"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best payment api for ai agents",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best hosting for mcp servers",
+  "ms": 636,
+  "urls": [
+   "reddit.com/r/mcp/comments/1lcw9ay/best_hosting_options_for_my_first_mcp_server",
+   "mintive.com/blog/mcp-server-hosting-platforms",
+   "cybernews.com/vps/best-mcp-hosting",
+   "diyai.io/ai-tools/hosting/best-mcp-server-hosting",
+   "hostadvice.com/vps/mcp-hosting",
+   "fast.io/resources/best-mcp-hosting-platforms",
+   "docs.aws.amazon.com/prescriptive-guidance/latest/mcp-strategies/mcp-hosting-strategy.html",
+   "createos.sh/blogs/where-to-host-mcp-server-free",
+   "findstack.com/resources/best-mcp-server-hosting",
+   "prefect.io/resources/best-mcp-deployment-platforms-enterprise-2026"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best hosting for mcp servers",
+  "ms": 462,
+  "urls": [
+   "diyai.io/ai-tools/hosting/best-mcp-server-hosting",
+   "scalar.com/learn/mcp/host-mcp-server",
+   "botperch.com/use-cases/mcp-server",
+   "wati.io/en/blog/where-to-host-mcp-server",
+   "eseospace.com/blog/best-mcp-hosting-platforms",
+   "toolpick.dev/blog/mcp-server-hosting-platforms-2026",
+   "pethost.dev/blog/hosting-with-mcp-server",
+   "hostfleet.net/where-to-host-mcp-servers-for-small-teams",
+   "kansei-link.com/en/insights/mcp-server-hosting-cost-comparison-2026",
+   "findstack.com/resources/best-mcp-server-hosting"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best hosting for mcp servers",
+  "ms": 1741,
+  "urls": [
+   "thefreedictionary.com/best",
+   "wordreference.com/definition/best",
+   "en.m.wiktionary.org/wiki/best",
+   "dictionary.cambridge.org/dictionary/english/best",
+   "merriam-webster.com/dictionary/best",
+   "dictionary.com/browse/best",
+   "opentable.com/nearby/restaurants-near-me-stony-point",
+   "bestbuy.com",
+   "bestbuy.com/site/store-locator",
+   "yelp.com/search"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best hosting for mcp servers",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best eval framework for llm apps",
+  "ms": 617,
+  "urls": [
+   "deepeval.com/blog/top-5-llm-evaluation-frameworks",
+   "reddit.com/r/LLMDevs/comments/1i6r1h9/top_6_open_source_llm_evaluation_frameworks",
+   "github.com/confident-ai/deepeval",
+   "atlan.com/know/llm-evaluation-frameworks-compared",
+   "datadoghq.com/blog/llm-evaluation-framework-best-practices",
+   "superannotate.com/blog/llm-evaluation-guide",
+   "comet.com/site/blog/llm-evaluation-frameworks",
+   "techsy.io/en/blog/best-llm-evaluation-tools",
+   "groundcover.com/learn/ai-observability/llm-evaluation-tools",
+   "machinelearningmastery.com/llm-evaluation-frameworks-compared-how-to-actually-measure-what-your-model-does"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best eval framework for llm apps",
+  "ms": 523,
+  "urls": [
+   "llms-technical-reviews.com/compare/evals",
+   "multigrid.ai/learn/eval-frameworks",
+   "trueiq.si/guides/best-llm-evaluation-frameworks",
+   "deepeval.com/docs/introduction",
+   "futureagi.com/blog/best-open-source-eval-frameworks-2026",
+   "cadence.withremote.ai/blog/best-llm-evaluation-frameworks",
+   "answers.databricks.com/llm-evaluation-tools",
+   "comet.com/site/blog/llm-evaluation-frameworks",
+   "deepeval.com/blog/top-5-llm-evaluation-frameworks",
+   "sloanreview.mit.edu/article/the-genai-app-step-youre-skimping-on-evaluations"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best eval framework for llm apps",
+  "ms": 1372,
+  "urls": [
+   "github.com/confident-ai/deepeval",
+   "deepeval.com/blog/top-5-llm-evaluation-frameworks",
+   "confident-ai.com/knowledge-base/compare/best-llm-evaluation-tools",
+   "superannotate.com/blog/llm-evaluation-guide",
+   "datadoghq.com/blog/llm-evaluation-framework-best-practices",
+   "braintrust.dev/articles/best-llm-evaluation-tools-integrations-2025",
+   "reddit.com/r/LLMDevs/comments/1i6r1h9/top_6_open_source_llm_evaluation_frameworks",
+   "evidentlyai.com/blog/llm-evaluation-framework",
+   "databricks.com/blog/best-practices-and-methods-llm-evaluation",
+   "mlflow.org/llm-evaluation"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best eval framework for llm apps",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "best data extraction api for research agents",
+  "ms": 654,
+  "urls": [
+   "brightdata.com/blog/web-data/best-research-apis",
+   "olostep.com/blog/best-web-data-apis",
+   "firecrawl.dev/blog/best-deep-research-apis",
+   "coresignal.com/blog/deep-research-apis",
+   "firecrawl.dev/blog/best-structured-data-extraction-tools",
+   "brightdata.com/blog/web-data/best-data-extraction-tools",
+   "llamaindex.ai/insights/best-document-extraction-apis",
+   "parallel.ai/articles/best-apis-for-building-an-autonomous-ai-research-agent",
+   "scraperapi.com/web-scraping/best-data-extraction-tools",
+   "firecrawl.dev/blog/best-web-extraction-tools"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "exa",
+  "query": "best data extraction api for research agents",
+  "ms": 502,
+  "urls": [
+   "brime.dev",
+   "firecrawl.dev/use-cases/deep-research",
+   "xdive.dev",
+   "fastcrw.com",
+   "firecrawl.dev/blog/best-deep-research-apis",
+   "parallel.ai",
+   "bestagentstack.com/search-apis-for-ai-agents.html",
+   "firecrawl.dev/blog/best-structured-data-extraction-tools",
+   "pondero.ai/agents/guides/firecrawl-vs-tavily-vs-exa-web-search-api-agents-june-2026",
+   "olostep.com/blog/apis-for-ai-research-agents"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "tavily",
+  "query": "best data extraction api for research agents",
+  "ms": 1343,
+  "urls": [
+   "searchcans.com/blog/research-apis-2026-data-extraction-guide",
+   "extend.ai/resources/ai-agent-document-extraction-apis",
+   "olostep.com/blog/best-web-data-apis",
+   "coresignal.com/blog/deep-research-apis",
+   "firecrawl.dev/blog/best-deep-research-apis",
+   "import.io/post/top-ai-web-data-extraction-tools-enterprise",
+   "searchcans.com/blog/extract-research-data-document-apis-guide",
+   "sim.ai/library/best-ai-agents-for-data-extraction-and-rag-in-2026",
+   "dev.to/valyuai/deep-research-api-for-ai-agents-the-complete-guide-2026-5bkl",
+   "reddit.com/r/AI_Agents/comments/1ik274z/which_agent_framework_to_use_for_data_extraction"
+  ],
+  "error": null,
+  "class": "selection"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "best data extraction api for research agents",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "selection"
+ },
+ {
+  "backend": "brave",
+  "query": "mcp official documentation",
+  "ms": 580,
+  "urls": [
+   "modelcontextprotocol.info/docs",
+   "modelcontextprotocol.io",
+   "github.com/modelcontextprotocol",
+   "github.com/modelcontextprotocol/modelcontextprotocol",
+   "learn.microsoft.com/en-us/training/support/mcp",
+   "developers.google.com/knowledge/reference/mcp",
+   "registry.modelcontextprotocol.io/docs",
+   "learn.microsoft.com/en-us/azure/developer/azure-mcp-server",
+   "learn.microsoft.com/en-us/training/support/mcp-developer-reference",
+   "docs.aws.amazon.com/aws-mcp"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "mcp official documentation",
+  "ms": 486,
+  "urls": [
+   "modelcontextprotocol.io/llms.txt",
+   "github.com/modelcontextprotocol/docs/blob/main/introduction.mdx",
+   "github.com/modelcontextprotocol/modelcontextprotocol",
+   "modelcontextprotocol.io/docs/draft/learn/architecture",
+   "modelcontextprotocol.io/specification/2025-11-25",
+   "modelcontextprotocol.io/docs/draft/sdk",
+   "ts.sdk.modelcontextprotocol.io/v2/llms.txt",
+   "py.sdk.modelcontextprotocol.io",
+   "developers.openai.com/api/docs/mcp",
+   "github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/specification/2026-07-28/index.mdx"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "mcp official documentation",
+  "ms": 1802,
+  "urls": [
+   "github.com/modelcontextprotocol/modelcontextprotocol",
+   "modelcontextprotocol.info/docs",
+   "mcpservers.com/docs",
+   "medium.com/@kireeti.nittala/complete-guide-to-mcp-b88d50c6746f",
+   "modelcontextprotocol.info",
+   "modelcontextprotocol.io/specification/2025-03-26",
+   "medium.com/@a_perspective/mcp-has-a-documentation-problem-heres-the-fix-2a4def2cebfa",
+   "modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+   "github.com/modelcontextprotocol",
+   "github.com/andrea9293/mcp-documentation-server/activity"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "mcp official documentation",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "exa api pricing",
+  "ms": 215,
+  "urls": [
+   "exa.ai/pricing",
+   "exa.ai/docs/admin/pricing",
+   "fastcrw.com/blog/exa-pricing-explained",
+   "keirolabs.cloud/blog/exa-api-pricing-2026",
+   "keirolabs.cloud/blog/exa-ai-api-guide-2026",
+   "therundown.ai/tools/exa",
+   "activepieces.com/blog/exa-30-search-api-pricing-and-rate-limits-2026",
+   "katteb.com/blog/exa-ai-agent",
+   "usagepricing.com/tools/pricing-calculator/exa-ai",
+   "usagepricing.com/blueprint/exa-ai"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "exa api pricing",
+  "ms": 173,
+  "urls": [
+   "exa.ai/pricing",
+   "exa.ai/docs/admin/billing",
+   "exa.ai/docs/llms-full.txt",
+   "exa.ai/docs/changelog",
+   "exa.ai/docs/admin/faqs",
+   "exa.ai/blog/exa-3",
+   "tpc.exa.ai/blog/recommended/scaling-llm-web-search-a-practical-guide-to-rate-limits-latency-and-price-per-1",
+   "tpc.exa.ai/blog/solution-recommendation/search-page-contents-and-research-agents-from-one-web-data-api",
+   "getmux.io/guides/exa-pricing-explained",
+   "exa.ai/use-cases/gtm"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "exa api pricing",
+  "ms": 108,
+  "urls": [
+   "apio.sh/apis/exa",
+   "usagepricing.com/blueprint/exa-ai",
+   "costbench.com/software/web-scraping/exa",
+   "usagepricing.com/tools/pricing-calculator/exa-ai",
+   "apiterms.com/api/exa.ai",
+   "exa.ai/docs/admin/pricing",
+   "exa.ai/pricing",
+   "apicostcalc.com/exa.html",
+   "tinyfish.ai/blog/exa-pricing",
+   "tokenscost.com/providers/exa"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "exa api pricing",
+  "ms": 90,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "brave search api documentation",
+  "ms": 550,
+  "urls": [
+   "brave.com/search/api",
+   "api-dashboard.search.brave.com/documentation",
+   "api-dashboard.search.brave.com/api-reference/web/search/get",
+   "api-dashboard.search.brave.com/documentation/services/web-search",
+   "api-dashboard.search.brave.com/documentation/quickstart",
+   "api.search.brave.com/app/documentation/web-search/get-started",
+   "brave.com/search/api/guides",
+   "scrapegraphai.com/blog/brave-search-api",
+   "github.com/kayvane1/brave-api",
+   "aws.amazon.com/marketplace/pp/prodview-qjlabherxghtq"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "brave search api documentation",
+  "ms": 456,
+  "urls": [
+   "api-dashboard.search.brave.com/documentation",
+   "api-dashboard.search.brave.com/documentation/quickstart",
+   "api-dashboard.search.brave.com/api-reference/web/search/post",
+   "api-dashboard.search.brave.com/documentation/services/web-search",
+   "brave.com/search/api",
+   "api-dashboard.search.brave.com/documentation/playground",
+   "api-dashboard.search.brave.com/api-reference/images/image_search",
+   "api-dashboard.search.brave.com/documentation/services/answers",
+   "api-dashboard.search.brave.com/api-reference/news/news_search/get",
+   "api-dashboard.search.brave.com/app/documentation/web-search/query"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "brave search api documentation",
+  "ms": 1643,
+  "urls": [
+   "public-api.org/api/1497/brave-search-api",
+   "exa.ai/websets/api-documentation-brave-search-api-technical-details-examples-cm8l2n1em02kwgf0ipwla8dsf",
+   "websets.exa.ai/api-documentation-brave-search-api-technical-details-examples-cm8l2n1em02kwgf0ipwla8dsf",
+   "scrapegraphai.com/blog/brave-search-api",
+   "aws.amazon.com/marketplace/pp/prodview-qjlabherxghtq",
+   "github.com/kayvane1/brave-api",
+   "trust.brave.app",
+   "brave.com/search/api",
+   "docs.openclaw.ai/tools/brave-search",
+   "reddit.com/r/scrapingtheweb/comments/1tlkrla/honest_brave_search_api_review_after_3_months_of"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "brave search api documentation",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "tavily api docs",
+  "ms": 652,
+  "urls": [
+   "docs.tavily.com/documentation/api-reference/introduction",
+   "tavily.com",
+   "app.tavily.com/home",
+   "github.com/tavily-ai/tavily-python",
+   "postman.com/api-reference-library/tavily/overview",
+   "muneebdev.com/tavily-ai-web-search-api-real-time-data-extraction",
+   "blog.tavily.com/getting-started-with-the-tavily-search-api",
+   "apitracker.io/a/tavily",
+   "tavily.com/blog/tavily-101-ai-powered-search-for-developers",
+   "apis.io/apis/tavily/tavily-search-api"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "tavily api docs",
+  "ms": 457,
+  "urls": [
+   "docs.tavily.com",
+   "docs.tavily.com/documentation/api-headers",
+   "docs.tavily.com/documentation/api-reference/endpoint/search",
+   "docs.tavily.com/documentation/api-reference/endpoint/extract",
+   "docs.tavily.com/sdk/python/reference",
+   "docs.tavily.com/documentation/api-reference/endpoint/crawl",
+   "docs.tavily.com/sdk/javascript/reference",
+   "docs.tavily.com/sdk/python/quick-start",
+   "docs.tavily.com/sdk/javascript/quick-start",
+   "docs.tavily.com/documentation/api-reference/endpoint/map"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "tavily api docs",
+  "ms": 1466,
+  "urls": [
+   "github.com/simonpierreboucher02/agentilab-tavily/tree/main/api-docs",
+   "docs.tavily.com",
+   "docs.tavily.com/sdk/python/reference",
+   "docs.gitguardian.com/secrets-detection/secrets-detection-engine/detectors/specifics/tavily_api_key",
+   "docs.tavily.com/sdk/python/reference",
+   "github.com/tavily-ai/tavily-python",
+   "docs.langchain.com/oss/python/integrations/providers/tavily",
+   "rocketreach.co/tavily-profile_b7205191c467382a",
+   "cbinsights.com/company/tavily",
+   "tavily.com"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "tavily api docs",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "cloudflare workers pricing",
+  "ms": 613,
+  "urls": [
+   "developers.cloudflare.com/workers/platform/pricing",
+   "cloudflare.com/plans/developer-platform",
+   "theserverless.dev/calculators/workers",
+   "developers.cloudflare.com/workers-ai/platform/pricing",
+   "anygen.io/showcase/cloudflare-workers-pricing/index.html",
+   "makerkit.dev/pricing-calculator/cloudflare",
+   "blog.blazingcdn.com/en-us/cloudflares-pricing-for-developers-a-closer-look-at-workers-pages",
+   "budgetforge.dev/tools/cloudflare-workers-pricing-2026",
+   "workers.cloudflare.com/plans",
+   "toolradar.com/tools/cloudflare-workers/pricing"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "cloudflare workers pricing",
+  "ms": 464,
+  "urls": [
+   "developers.cloudflare.com/workers/platform/pricing",
+   "cloudflare.com/plans/developer-platform-pricing",
+   "cloudflare.com/plans",
+   "developers.cloudflare.com/workers/platform/limits",
+   "cloudflare.com/products/workers",
+   "cloudflare.com/pricing.md",
+   "blog.cloudflare.com/workers-pricing-scale-to-zero",
+   "developers.cloudflare.com/kv/platform/pricing",
+   "developers.cloudflare.com/workflows/reference/pricing",
+   "developers.cloudflare.com/d1/platform/pricing"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "cloudflare workers pricing",
+  "ms": 1319,
+  "urls": [
+   "theserverless.dev/calculators/workers",
+   "reddit.com/r/CloudFlare/comments/16ufysd/new_workers_pricing_never_pay_to_wait_on_io_again",
+   "developers.cloudflare.com/workers/platform/pricing",
+   "redsharkdigital.com/faqs/how-much-do-cloudflare-workers-cost",
+   "news.ycombinator.com/item",
+   "buildoto.com/en/blog/cloudflare-workers-pricing-real-costs",
+   "cloudflare.com/plans",
+   "cloudflare.com/plans/developer-platform-pricing",
+   "peerspot.com/questions/what-is-your-experience-regarding-pricing-and-costs-for-cloudflare-workers",
+   "cloudflare.com/plans/developer-platform"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "cloudflare workers pricing",
+  "ms": 89,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "anthropic model context protocol github",
+  "ms": 681,
+  "urls": [
+   "github.com/modelcontextprotocol",
+   "github.com/madhukarkumar/anthropic-mcp-servers",
+   "github.com/modelcontextprotocol/servers",
+   "medium.com/@EleventhHourEnthusiast/model-context-protocol-for-github-integration-0605ecf29f96",
+   "github.com/modelcontextprotocol/modelcontextprotocol",
+   "github.com/arkapatra31/model-context-protocol",
+   "github.com/anthropics/claude-ai-mcp",
+   "reddit.com/r/Anthropic/comments/1h2buuv/github_awesome_mcp_servers_a_collection_of_model",
+   "anthropic.com/news/model-context-protocol",
+   "github.com/topics/model-context-protocol"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "anthropic model context protocol github",
+  "ms": 492,
+  "urls": [
+   "github.com/modelcontextprotocol/modelcontextprotocol",
+   "github.com/modelcontextprotocol/typescript-sdk",
+   "github.com/modelcontextprotocol/python-sdk",
+   "github.com/modelcontextprotocol/servers",
+   "github.com/modelcontextprotocol/docs/blob/main/introduction.mdx",
+   "github.com/anthropics/claude-ai-mcp",
+   "github.com/modelcontextprotocol/modelcontextprotocol/blob/ff960c9e/docs/specification/2025-11-25/index.mdx",
+   "github.com/modelcontextprotocol/modelcontextprotocol/releases",
+   "github.com/modelcontextprotocol/.github/blob/main/profile/README.md",
+   "github.com/modelcontextprotocol/docs/blob/main/quickstart/client.mdx"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "anthropic model context protocol github",
+  "ms": 1307,
+  "urls": [
+   "medium.com/@EleventhHourEnthusiast/model-context-protocol-for-github-integration-0605ecf29f96",
+   "github.com/madhukarkumar/anthropic-mcp-servers",
+   "developer.microsoft.com/blog/microsoft-partners-with-anthropic-to-create-official-c-sdk-for-model-context-protocol",
+   "reddit.com/r/Anthropic/comments/1kvumzf/claude_mcp_and_github_connection",
+   "github.com/anthropics/claude-ai-mcp",
+   "github.com/topics/model-context-protocol",
+   "github.com/modelcontextprotocol",
+   "youtube.com/watch",
+   "anthropic.com/news/model-context-protocol",
+   "github.com/cloudflare/workerd/discussions/4496"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "anthropic model context protocol github",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "langchain python documentation",
+  "ms": 850,
+  "urls": [
+   "docs.langchain.com/oss/python/langchain/overview",
+   "python.langchain.com/api_reference",
+   "reference.langchain.com/python/langchain",
+   "api.python.langchain.com",
+   "reference.langchain.com",
+   "langchain.readthedocs.io",
+   "reference.langchain.com/python/langchain/overview",
+   "langchain-doc.readthedocs.io/en/latest/index.html",
+   "github.com/langchain-ai/docs",
+   "reference.langchain.com/python/langchain-core"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "langchain python documentation",
+  "ms": 506,
+  "urls": [
+   "docs.langchain.com/oss/python/reference/overview",
+   "docs.langchain.com",
+   "docs.langchain.com/oss/python/langchain/quickstart",
+   "docs.langchain.com/oss/python/langchain/overview",
+   "docs.langchain.com/oss/python/langchain/install",
+   "docs.langchain.com/oss/python/langchain/get-help",
+   "docs.langchain.com/oss/python/langchain/models",
+   "python.langchain.com/api_reference",
+   "docs.langchain.com/oss/python/integrations/providers/overview",
+   "api.python.langchain.com/en/latest/document_loaders/chat-models"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "langchain python documentation",
+  "ms": 1881,
+  "urls": [
+   "docs.langchain.com/oss/python/langchain/overview",
+   "python.langchain.com/api_reference",
+   "github.com/Mintplex-Labs/langchain-python/blob/master/README.md",
+   "reference.langchain.com",
+   "medium.com/@yashvaantlakham73/learn-langchain-using-python-6e5e1b4e560e",
+   "langchain-doc.readthedocs.io/en/latest/index.html",
+   "reference.langchain.com/python/langchain/overview",
+   "docs.langchain.com/oss/python/learn",
+   "github.com/SivakumarBalu/langchain-python-example",
+   "indeed.com/q-python-langchain-l-remote-jobs.html"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "langchain python documentation",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "openai api reference",
+  "ms": 782,
+  "urls": [
+   "developers.openai.com/api/reference/overview",
+   "developers.openai.com/api/docs",
+   "developers.openai.com/api/reference/python",
+   "github.com/openai/openai-openapi",
+   "developers.openai.com/api/docs/quickstart",
+   "platform.openai.com/docs/overview",
+   "developers.openai.com/api/reference/responses/overview",
+   "developers.openai.com/api/reference/python/resources/responses",
+   "openai.com/index/openai-api",
+   "platform.openai.com/docs/api-reference/streaming"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "openai api reference",
+  "ms": 502,
+  "urls": [
+   "developers.openai.com/api/reference/llms-full.txt",
+   "platform.openai.com/api/docs/api-reference",
+   "developers.openai.com/api/docs",
+   "developers.openai.com/api/reference/resources/chat",
+   "github.com/openai/openai-openapi",
+   "developers.openai.com/api/docs/quickstart",
+   "developers.openai.com/api/reference/resources/completions/index.md",
+   "platform.openai.com/docs/static/api-definition.yaml",
+   "developers.openai.com/api/reference/resources/models/index.md",
+   "developers.openai.com/api/reference/resources/responses/methods/create"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "openai api reference",
+  "ms": 1302,
+  "urls": [
+   "developers.openai.com/api/reference/overview",
+   "developersdigest.tech/reference/api-compatibility/openai",
+   "context7.com/websites/developers_openai_api_reference_resources",
+   "learn.microsoft.com/en-us/azure/foundry/openai/reference",
+   "developers.openai.com/api/reference/python",
+   "gist.github.com/decagondev/f6a442c26f824f0567a8e383ecaa97fe",
+   "community.openai.com/t/how-can-i-get-my-gpt-api-endpoint/565915",
+   "openai.com/index/openai-api",
+   "developers.openai.com/api/docs",
+   "openai.com/api"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "openai api reference",
+  "ms": 89,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "huggingface transformers documentation",
+  "ms": 627,
+  "urls": [
+   "huggingface.co/docs/transformers/en/index",
+   "huggingface.co/transformers",
+   "huggingface.co/docs",
+   "huggingface.co/transformers/v3.0.2/index.html",
+   "huggingface.co/docs/hub/transformers",
+   "github.com/huggingface/transformers",
+   "huggingface.co/transformers/v4.9.2/index.html",
+   "huggingface.co/docs/transformers.js/index",
+   "huggingface.co/docs/transformers/v4.13.0/en/index",
+   "huggingface.co/transformers/v4.0.1/index.html"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "huggingface transformers documentation",
+  "ms": 469,
+  "urls": [
+   "huggingface.co/docs/transformers/en/index",
+   "huggingface.co/docs/transformers/main/en/index",
+   "huggingface.co/docs/transformers/en/installation",
+   "huggingface.co/docs/transformers/models",
+   "huggingface.co/docs",
+   "huggingface.co/docs/transformers/notebooks",
+   "github.com/huggingface/transformers/blob/main/docs/source/en/_toctree.yml",
+   "huggingface.co/docs/transformers/en/pipeline_tutorial",
+   "github.com/huggingface/transformers/blob/main/docs/README.md",
+   "huggingface.co/docs/transformers/trainer"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "huggingface transformers documentation",
+  "ms": 1300,
+  "urls": [
+   "github.com/huggingface/transformers",
+   "huggingface.co/docs/transformers/en/index",
+   "huggingface.co/learn/llm-course/en/chapter1/1",
+   "huggingface.co/transformers/v3.0.2/index.html",
+   "huggingface.co/docs/transformers.js/en/index",
+   "web.stanford.edu/class/cs224n/materials/hf_transformers_tutorial.pdf",
+   "huggingface.co/learn/llm-course/en/chapter1/3",
+   "huggingface.co/docs",
+   "scribd.com/document/968720734/Day40-Transformers-and-HuggingFace",
+   "pytorch.org/hub/huggingface_pytorch-transformers"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "huggingface transformers documentation",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "stripe api docs",
+  "ms": 635,
+  "urls": [
+   "docs.stripe.com/api",
+   "docs.stripe.com/apis",
+   "docs.stripe.com",
+   "support.stripe.com/topics/api",
+   "docs.stripe.com/api-v2-overview",
+   "docs.stripe.com/api/authentication",
+   "stripe.dev/stripe-ios/stripe/documentation/stripe/stripeapi",
+   "docs.stripe.com/keys",
+   "docs.stripe.com/get-started/api-request",
+   "docs.stripe.com/payments/payment-methods"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "stripe api docs",
+  "ms": 576,
+  "urls": [
+   "docs.stripe.com/api",
+   "docs.stripe.com",
+   "docs.stripe.com/payments-api/tour",
+   "docs.stripe.com/get-started/api-request",
+   "docs.stripe.com/api-v2-overview",
+   "docs.stripe.com/api/payment_intents",
+   "docs.stripe.com/sdks",
+   "docs.stripe.com/quickstarts",
+   "github.com/stripe/openapi",
+   "docs.stripe.com/sdks/server-side"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "stripe api docs",
+  "ms": 1293,
+  "urls": [
+   "docs.stripe.com/api",
+   "docs.stripe.com/apis",
+   "docs.stripe.com/keys",
+   "docs.stripe.com/api-v2-overview",
+   "docs.stripe.com",
+   "apitracker.io/a/stripe",
+   "reddit.com/r/webdev/comments/skupom/what_is_the_framework_behind_stripe_api",
+   "stripe.dev",
+   "docs.stripe.com/js",
+   "docs.stripe.com/cli/docs"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "stripe api docs",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "supabase pricing",
+  "ms": 312,
+  "urls": [
+   "supabase.com/pricing",
+   "supabase.com/docs/guides/platform/billing-on-supabase",
+   "activepieces.com/blog/supabase-pricing-free-tier-limits-pro-costs-egress",
+   "reddit.com/r/Supabase/comments/1l9kvd0/is_supabase_costly",
+   "schematichq.com/blog/supabase-pricing",
+   "youtube.com/watch",
+   "uibakery.io/blog/supabase-pricing",
+   "bytebase.com/blog/supabase-vs-aws-database-pricing",
+   "metacto.com/blogs/the-true-cost-of-supabase-a-comprehensive-guide-to-pricing-integration-and-maintenance",
+   "nocode.mba/articles/supabase-pricing"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "supabase pricing",
+  "ms": 458,
+  "urls": [
+   "supabase.com/pricing",
+   "supabase.com/docs/guides/platform/billing-on-supabase",
+   "supabase.com/kb/faqs/platform/database-only-cost",
+   "supabase.com/docs/guides/platform/compute-and-disk",
+   "supabase.com/docs/guides/platform/your-monthly-invoice",
+   "supabase.com/solutions/hosted-postgres",
+   "supabase.com/docs/guides/platform/manage-your-usage/monthly-active-users",
+   "github.com/supabase/supabase/blob/b6c0c606/packages/shared-data/plans.ts",
+   "supabase.com/blog/organization-based-billing",
+   "devversus.com/pricing/supabase"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "supabase pricing",
+  "ms": 2017,
+  "urls": [
+   "schematichq.com/blog/supabase-pricing",
+   "softwaresuggest.com/supabase/pricing",
+   "metacto.com/blogs/the-true-cost-of-supabase-a-comprehensive-guide-to-pricing-integration-and-maintenance",
+   "uibakery.io/blog/supabase-pricing",
+   "activepieces.com/blog/supabase-pricing-free-tier-limits-pro-costs-egress",
+   "bytebase.com/blog/supabase-vs-aws-database-pricing",
+   "github.com/orgs/supabase/discussions/1173",
+   "supabase.com/pricing",
+   "supabase.com/docs/guides/platform/billing-on-supabase",
+   "reddit.com/r/Supabase/comments/1l9kvd0/is_supabase_costly"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "supabase pricing",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "vercel ai sdk documentation",
+  "ms": 626,
+  "urls": [
+   "vercel.com/docs/ai-sdk",
+   "ai-sdk.dev/docs/introduction",
+   "vercel.com/ai-sdk",
+   "github.com/vercel/ai",
+   "vercel.com/docs/ai-gateway/sdks-and-apis/ai-sdk",
+   "vercel.com/kb/ai-sdk",
+   "vercel.com/blog/introducing-the-vercel-ai-sdk",
+   "vercel.com/blog/ai-sdk-6",
+   "ai-sdk.dev/docs/reference",
+   "ai-sdk.dev"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "vercel ai sdk documentation",
+  "ms": 476,
+  "urls": [
+   "ai-sdk.dev/docs",
+   "vercel.com/docs/ai-sdk",
+   "ai-sdk.dev",
+   "ai-sdk.dev/docs/reference",
+   "ai-sdk.dev/docs/getting-started/choosing-a-provider",
+   "ai-sdk.dev/docs/getting-started/navigating-the-library",
+   "ai-sdk.dev/docs/reference/ai-sdk-core",
+   "ai-sdk.dev/docs/foundations/providers-and-models",
+   "ai-sdk.dev/docs/getting-started/nodejs",
+   "github.com/vercel/ai"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "vercel ai sdk documentation",
+  "ms": 1603,
+  "urls": [
+   "vercel.com/docs/ai-sdk",
+   "ai-sdk.dev/docs/introduction",
+   "vercel.com/blog/introducing-the-vercel-ai-sdk",
+   "github.com/vercel/ai",
+   "vercel.com/ai-sdk",
+   "youtube.com/watch",
+   "vercel.com/docs/ai-gateway/sdks-and-apis/ai-sdk",
+   "ai-sdk.dev",
+   "ai-sdk.dev/docs/reference",
+   "ai-sdk.dev/docs/getting-started"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "vercel ai sdk documentation",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "npm registry package search",
+  "ms": 628,
+  "urls": [
+   "docs.npmjs.com/cli/v11/commands/npm-search",
+   "docs.oracle.com/en/cloud/paas/visual-builder/visualbuilder-manage-development-process/browse-search-packages-your-projects-npm-registry.html",
+   "npmjs.com/package/search-npm-registry",
+   "npmx.dev",
+   "docs.npmjs.com/searching-for-and-choosing-packages-to-download",
+   "courses.cs.washington.edu/courses/cse481v/21sp/projects/team1/node-v14.17.0-linux-x64/lib/node_modules/npm/docs/public/cli-commands/npm-search",
+   "docs.npmjs.com/cli/search",
+   "apps.apple.com/us/app/npm-registry-package-search/id1360641778",
+   "stackoverflow.com/questions/34071621/query-npmjs-registry-via-api",
+   "hexmos.com/freedevtools/tldr/npm/npm-search"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "npm registry package search",
+  "ms": 478,
+  "urls": [
+   "github.com/npm/registry/blob/main/docs/REGISTRY-API.md",
+   "docs.npmjs.com/cli/v11/commands/npm-search",
+   "docs.npmjs.com/cli/v10/commands/npm-search",
+   "docs.npmjs.com/searching-for-and-choosing-packages-to-download",
+   "zingu.ai/endpoints/npmjs.org:npm-registry-api:GET:_-_v1_search",
+   "npmjs.com/package/libnpmsearch",
+   "npmjs.com/package/query-registry",
+   "npmjs.com/package/search-packages",
+   "npmjs.com/package/search-npm-registry",
+   "stackoverflow.com/questions/47308559/why-does-npm-search-provide-incomplete-results"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "npm registry package search",
+  "ms": 1339,
+  "urls": [
+   "devnovatools.com/packages/npm-search",
+   "errorhandle.ai/programatically-search-npm-registry-for-package",
+   "commandmasters.com/commands/npm-search-common",
+   "github.com/eveningkid/search-npm-registry",
+   "stackoverflow.com/questions/40374705/programatically-search-npm-registry-for-package",
+   "npmjs.com/search",
+   "docs.npmjs.com/searching-for-and-choosing-packages-to-download",
+   "registry.npmjs.org/npm/latest",
+   "npmjs.com",
+   "npmx.dev"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "npm registry package search",
+  "ms": 87,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "pypi package mcp",
+  "ms": 602,
+  "urls": [
+   "pypi.org/project/mcp",
+   "pypi.org/project/mcp-pypi",
+   "github.com/loonghao/pypi-query-mcp-server",
+   "pypistats.org/packages/mcp",
+   "deps.dev/pypi/mcp",
+   "py.sdk.modelcontextprotocol.io/get-started/installation",
+   "github.com/modelcontextprotocol/python-sdk",
+   "pypi.org/project/mcp-server-git",
+   "pypi.org/project/fastmcp",
+   "py.sdk.modelcontextprotocol.io"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "pypi package mcp",
+  "ms": 507,
+  "urls": [
+   "pypi.org/project/mcp",
+   "py.sdk.modelcontextprotocol.io/get-started/installation",
+   "github.com/modelcontextProtocol/python-sdk",
+   "pypi.org/project/mcp/2.0.1",
+   "pypi.org/project/mcp/2.0.0rc1",
+   "pypi.org/project/mcp/1.28.0",
+   "pypi.org/project/mcp/2.0.0b1",
+   "pypi.org/project/mcp/2.0.0b2",
+   "pypi.org/project/mcp/1.27.1",
+   "pypi.org/project/mcp-types"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "pypi package mcp",
+  "ms": 1339,
+  "urls": [
+   "deps.dev/pypi/mcp",
+   "github.com/loonghao/pypi-query-mcp-server",
+   "devblogs.microsoft.com/azure-sdk/azure-mcp-server-better-python-support",
+   "youtube.com/watch",
+   "pypi.org/project/mcp-pypi",
+   "pypistats.org/packages/mcp",
+   "pypi.org/project/mcp",
+   "pypi.org/project/mcp-types",
+   "pypi.org/project/mcp-atlassian",
+   "pypi.org/project/fastmcp"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "pypi package mcp",
+  "ms": 91,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ },
+ {
+  "backend": "brave",
+  "query": "docker mcp catalog",
+  "ms": 329,
+  "urls": [
+   "docs.docker.com/ai/mcp-catalog-and-toolkit/catalog",
+   "hub.docker.com/mcp",
+   "docs.docker.com/ai/mcp-catalog-and-toolkit",
+   "github.com/docker/mcp-registry",
+   "youtube.com/watch",
+   "medium.com/@nomannayeem/docker-mcp-catalog-and-toolkit-simplifying-model-context-protocol-integration-039ede17de14",
+   "docker.com/blog/finding-the-right-ai-developer-tools-mcp-catalog",
+   "docker.com/products/mcp-enterprise-gateway",
+   "hub.docker.com/u/mcp",
+   "docker.com/blog/build-custom-mcp-catalog"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "exa",
+  "query": "docker mcp catalog",
+  "ms": 479,
+  "urls": [
+   "hub.docker.com/mcp",
+   "docs.docker.com/ai/mcp-catalog-and-toolkit/catalog",
+   "docs.docker.com/ai/mcp-catalog-and-toolkit",
+   "docs.docker.com/ai/mcp-catalog-and-toolkit/cli",
+   "docs.docker.com/docker-hub/image-library/catalogs",
+   "docs.docker.com/reference/cli/docker/mcp/catalog",
+   "docs.docker.com/reference/cli/docker/mcp/catalog/server/ls",
+   "github.com/docker/mcp-registry",
+   "docs.docker.com/ai/mcp-catalog-and-toolkit/toolkit",
+   "hub.docker.com/r/mcp/docker-mcp-catalog"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "tavily",
+  "query": "docker mcp catalog",
+  "ms": 1385,
+  "urls": [
+   "docs.docker.com/ai/mcp-catalog-and-toolkit/catalog",
+   "medium.com/@nomannayeem/docker-mcp-catalog-and-toolkit-simplifying-model-context-protocol-integration-039ede17de14",
+   "linkedin.com/learning/build-and-deploy-secure-ai-workloads-with-docker/explore-the-docker-mcp-catalog",
+   "docs.docker.com/ai/mcp-catalog-and-toolkit",
+   "github.com/docker/mcp-registry",
+   "youtube.com/watch",
+   "dev.to/docker/docker-mcp-catalog-toolkit-building-smarter-ai-agents-with-ease-408c",
+   "mcp.docker.com",
+   "docker.com/products/mcp-enterprise-gateway",
+   "hub.docker.com/u/mcp"
+  ],
+  "error": null,
+  "class": "verification"
+ },
+ {
+  "backend": "firecrawl",
+  "query": "docker mcp catalog",
+  "ms": 88,
+  "urls": [],
+  "error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://api.firecrawl.dev/v1/search'\nFor more information check: https://developer.mozilla.org/en-US/doc",
+  "class": "verification"
+ }
+]

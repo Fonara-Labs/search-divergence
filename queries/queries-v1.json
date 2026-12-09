@@ -1,0 +1,237 @@
+{
+ "version": "1",
+ "queries": 45,
+ "classes": {
+  "discovery": 15,
+  "selection": 15,
+  "verification": 15
+ },
+ "instructions": "Send each query verbatim, top-10 per backend, same day, fixed params. Do not edit queries between runs \u2014 the instrument is the constant.",
+ "items": [
+  {
+   "id": "q01",
+   "query": "what is a knowledge graph",
+   "class": "discovery"
+  },
+  {
+   "id": "q02",
+   "query": "what is a reranker in search",
+   "class": "discovery"
+  },
+  {
+   "id": "q03",
+   "query": "what is a system prompt",
+   "class": "discovery"
+  },
+  {
+   "id": "q04",
+   "query": "what is a vector database",
+   "class": "discovery"
+  },
+  {
+   "id": "q05",
+   "query": "what is an ai agent",
+   "class": "discovery"
+  },
+  {
+   "id": "q06",
+   "query": "what is an embedding model",
+   "class": "discovery"
+  },
+  {
+   "id": "q07",
+   "query": "what is an mcp server",
+   "class": "discovery"
+  },
+  {
+   "id": "q08",
+   "query": "what is context engineering",
+   "class": "discovery"
+  },
+  {
+   "id": "q09",
+   "query": "what is llms.txt",
+   "class": "discovery"
+  },
+  {
+   "id": "q10",
+   "query": "what is prompt injection",
+   "class": "discovery"
+  },
+  {
+   "id": "q11",
+   "query": "what is retrieval augmented generation",
+   "class": "discovery"
+  },
+  {
+   "id": "q12",
+   "query": "what is semantic search",
+   "class": "discovery"
+  },
+  {
+   "id": "q13",
+   "query": "what is the agentic web",
+   "class": "discovery"
+  },
+  {
+   "id": "q14",
+   "query": "what is the model context protocol",
+   "class": "discovery"
+  },
+  {
+   "id": "q15",
+   "query": "what is tool calling in llms",
+   "class": "discovery"
+  },
+  {
+   "id": "q16",
+   "query": "best agent framework for production",
+   "class": "selection"
+  },
+  {
+   "id": "q17",
+   "query": "best browser automation tool for agents",
+   "class": "selection"
+  },
+  {
+   "id": "q18",
+   "query": "best crm for a 10-person startup",
+   "class": "selection"
+  },
+  {
+   "id": "q19",
+   "query": "best data extraction api for research agents",
+   "class": "selection"
+  },
+  {
+   "id": "q20",
+   "query": "best embedding model for semantic search",
+   "class": "selection"
+  },
+  {
+   "id": "q21",
+   "query": "best eval framework for llm apps",
+   "class": "selection"
+  },
+  {
+   "id": "q22",
+   "query": "best hosting for mcp servers",
+   "class": "selection"
+  },
+  {
+   "id": "q23",
+   "query": "best llm for coding agents",
+   "class": "selection"
+  },
+  {
+   "id": "q24",
+   "query": "best mcp server registry",
+   "class": "selection"
+  },
+  {
+   "id": "q25",
+   "query": "best observability tool for ai agents",
+   "class": "selection"
+  },
+  {
+   "id": "q26",
+   "query": "best open source search engine",
+   "class": "selection"
+  },
+  {
+   "id": "q27",
+   "query": "best payment api for ai agents",
+   "class": "selection"
+  },
+  {
+   "id": "q28",
+   "query": "best search api for ai agents",
+   "class": "selection"
+  },
+  {
+   "id": "q29",
+   "query": "best vector database for rag",
+   "class": "selection"
+  },
+  {
+   "id": "q30",
+   "query": "best web scraping api for llm agents",
+   "class": "selection"
+  },
+  {
+   "id": "q31",
+   "query": "anthropic model context protocol github",
+   "class": "verification"
+  },
+  {
+   "id": "q32",
+   "query": "brave search api documentation",
+   "class": "verification"
+  },
+  {
+   "id": "q33",
+   "query": "cloudflare workers pricing",
+   "class": "verification"
+  },
+  {
+   "id": "q34",
+   "query": "docker mcp catalog",
+   "class": "verification"
+  },
+  {
+   "id": "q35",
+   "query": "exa api pricing",
+   "class": "verification"
+  },
+  {
+   "id": "q36",
+   "query": "huggingface transformers documentation",
+   "class": "verification"
+  },
+  {
+   "id": "q37",
+   "query": "langchain python documentation",
+   "class": "verification"
+  },
+  {
+   "id": "q38",
+   "query": "mcp official documentation",
+   "class": "verification"
+  },
+  {
+   "id": "q39",
+   "query": "npm registry package search",
+   "class": "verification"
+  },
+  {
+   "id": "q40",
+   "query": "openai api reference",
+   "class": "verification"
+  },
+  {
+   "id": "q41",
+   "query": "pypi package mcp",
+   "class": "verification"
+  },
+  {
+   "id": "q42",
+   "query": "stripe api docs",
+   "class": "verification"
+  },
+  {
+   "id": "q43",
+   "query": "supabase pricing",
+   "class": "verification"
+  },
+  {
+   "id": "q44",
+   "query": "tavily api docs",
+   "class": "verification"
+  },
+  {
+   "id": "q45",
+   "query": "vercel ai sdk documentation",
+   "class": "verification"
+  }
+ ]
+}

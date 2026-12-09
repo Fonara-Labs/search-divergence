@@ -1,0 +1,30 @@
+{
+ "purpose": "Replication of the 2026-10-29 run with a fixed Firecrawl adapter, plus the fourth-backend slot test.",
+ "pacing": "firecrawl 3 s between calls, one 429 retry",
+ "backends_attempted": [
+  "brave",
+  "exa",
+  "tavily",
+  "firecrawl"
+ ],
+ "notes": [
+  "Firecrawl: 38/45 answered; 9 rate-limit trips, 7 fatal, 2 recovered on retry (those rows carry both an error string and results).",
+  "Sets the quartet: 1,098 distinct result-slots, 709/213/114/62 by consensus.",
+  "Tavily p50 fell from 1,401 ms to 131 ms \u2014 treat latency as a timestamp, not a property."
+ ],
+ "date": "2026-11-02",
+ "queries": 45,
+ "depth": 10,
+ "locale": "provider default, single region",
+ "instrument": "queries/queries-v1.json",
+ "records": 180,
+ "records_with_results": 173,
+ "errors": 9,
+ "consensus_trio": {
+  "1": 761,
+  "2": 184,
+  "3": 72
+ },
+ "distinct_urls_trio": 1017,
+ "analyzer": "src/analyze.py"
+}

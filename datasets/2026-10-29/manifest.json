@@ -1,0 +1,30 @@
+{
+ "purpose": "Backend selection \u2014 decide the launch trio on measurement rather than reputation.",
+ "pacing": "none",
+ "backends_attempted": [
+  "brave",
+  "exa",
+  "tavily",
+  "firecrawl"
+ ],
+ "notes": [
+  "Firecrawl failed 45/45: broker sent maxResults, API requires limit (400 on every call).",
+  "Parallel was probed separately (3 calls): broker posted query where the API requires search_queries (422), and the account returned 402. Not in raw.json.",
+  "First run of the series."
+ ],
+ "date": "2026-10-29",
+ "queries": 45,
+ "depth": 10,
+ "locale": "provider default, single region",
+ "instrument": "queries/queries-v1.json",
+ "records": 180,
+ "records_with_results": 135,
+ "errors": 45,
+ "consensus_trio": {
+  "1": 795,
+  "2": 184,
+  "3": 61
+ },
+ "distinct_urls_trio": 1040,
+ "analyzer": "src/analyze.py"
+}

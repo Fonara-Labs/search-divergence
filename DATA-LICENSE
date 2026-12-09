@@ -1,0 +1,34 @@
+# Data licence
+
+The contents of `datasets/`, `queries/` and the reports in this repository are
+licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)**
+licence: https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt the material for any purpose, including
+commercially, provided you give appropriate credit to Fonara Labs, Inc., link to
+the licence, and indicate whether changes were made.
+
+Attribution, in a form that fits your surface:
+
+> Source: Fonara Labs, "Search divergence" dataset (2026),
+> https://github.com/Fonara-Labs/search-divergence, CC BY 4.0.
+
+## What the data is, and is not
+
+Each record contains the query text, a list of normalised URLs, the response
+time, and the error state. It contains **no page titles, no snippets, no page
+content, and no provider identifiers beyond the backend name.** It records where
+results pointed, not what any provider's index contains.
+
+## What this licence does not cover
+
+It grants no rights to the underlying search results themselves, nor to any
+provider's marks, nor to the `src/` code (MIT — see LICENSE). If you redistribute
+the raw URL lists, you are responsible for your own compliance with the terms of
+the search APIs that produced them.
+
+## No warranty
+
+The data is provided as-is, captured on the dates stated. URLs rot, providers
+change, and a run is a timestamp. Nothing here is a warranty of fitness, accuracy,
+or completeness.

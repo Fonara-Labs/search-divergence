@@ -1,0 +1,141 @@
+{
+ "backends": [
+  "brave",
+  "exa",
+  "tavily"
+ ],
+ "queries": 45,
+ "distinct_urls": 1017,
+ "mean_distinct_per_query": 22.6,
+ "consensus": {
+  "1": 761,
+  "2": 184,
+  "3": 72
+ },
+ "status": {
+  "brave": {
+   "queries": 45,
+   "ok": 45,
+   "failed": 0,
+   "recovered_after_error": 0,
+   "p50_ms": 219,
+   "p90_ms": 355,
+   "mean_results": 10.0
+  },
+  "exa": {
+   "queries": 45,
+   "ok": 45,
+   "failed": 0,
+   "recovered_after_error": 0,
+   "p50_ms": 178,
+   "p90_ms": 230,
+   "mean_results": 10.0
+  },
+  "tavily": {
+   "queries": 45,
+   "ok": 45,
+   "failed": 0,
+   "recovered_after_error": 0,
+   "p50_ms": 131,
+   "p90_ms": 139,
+   "mean_results": 10.0
+  }
+ },
+ "unique": {
+  "brave": {
+   "unique_urls": 215,
+   "own_urls": 450,
+   "unique_pct_of_own": 47.8,
+   "by_class": {
+    "discovery": {
+     "unique": 56,
+     "own": 150,
+     "pct": 37.3
+    },
+    "selection": {
+     "unique": 89,
+     "own": 150,
+     "pct": 59.3
+    },
+    "verification": {
+     "unique": 70,
+     "own": 150,
+     "pct": 46.7
+    }
+   }
+  },
+  "exa": {
+   "unique_urls": 311,
+   "own_urls": 448,
+   "unique_pct_of_own": 69.4,
+   "by_class": {
+    "discovery": {
+     "unique": 106,
+     "own": 150,
+     "pct": 70.7
+    },
+    "selection": {
+     "unique": 114,
+     "own": 149,
+     "pct": 76.5
+    },
+    "verification": {
+     "unique": 91,
+     "own": 149,
+     "pct": 61.1
+    }
+   }
+  },
+  "tavily": {
+   "unique_urls": 235,
+   "own_urls": 447,
+   "unique_pct_of_own": 52.6,
+   "by_class": {
+    "discovery": {
+     "unique": 64,
+     "own": 150,
+     "pct": 42.7
+    },
+    "selection": {
+     "unique": 93,
+     "own": 147,
+     "pct": 63.3
+    },
+    "verification": {
+     "unique": 78,
+     "own": 150,
+     "pct": 52.0
+    }
+   }
+  }
+ },
+ "pairs": {
+  "brave|exa": {
+   "queries": 45,
+   "mean_jaccard": 0.155,
+   "mean_shared_top10": 2.6,
+   "top1_agreement_pct": 20.0,
+   "rank_corr_positions": 0.24,
+   "rank_corr_dense": 0.28,
+   "n_with_corr": 10
+  },
+  "brave|tavily": {
+   "queries": 45,
+   "mean_jaccard": 0.29,
+   "mean_shared_top10": 4.2,
+   "top1_agreement_pct": 11.1,
+   "rank_corr_positions": 0.23,
+   "rank_corr_dense": 0.21,
+   "n_with_corr": 30
+  },
+  "exa|tavily": {
+   "queries": 45,
+   "mean_jaccard": 0.121,
+   "mean_shared_top10": 2.1,
+   "top1_agreement_pct": 4.4,
+   "rank_corr_positions": -0.11,
+   "rank_corr_dense": -0.15,
+   "n_with_corr": 6
+  }
+ }
+}

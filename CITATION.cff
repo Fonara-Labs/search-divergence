@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite it as below."
+title: "Search divergence: cross-backend agreement in web search results"
+type: dataset
+authors:
+  - name: "Fonara Labs, Inc."
+    website: "https://fonaralabs.com"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+url: "https://github.com/Fonara-Labs/search-divergence"
+abstract: >-
+  Top-10 results for 45 fixed queries, captured from four independent web-search
+  backends on two dates (2026-10-29 and 2026-11-02), normalised to URLs and joined
+  across backends. About 75% of returned results are unique to a single backend;
+  the three live backends agree on 5.9%-7.1% of results. Includes the analysis code
+  that recomputes every published figure from the raw files.
+keywords:
+  - search
+  - web search api
+  - retrieval
+  - ai agents
+  - rag
+  - benchmark
+  - divergence
