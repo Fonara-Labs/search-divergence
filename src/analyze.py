@@ -196,6 +196,7 @@ def analyze(raw: list[dict], only: list[str] | None = None) -> dict:
         "distinct_urls": distinct,
         "mean_distinct_per_query": round(distinct / len(queries), 1) if queries else None,
         "consensus": consensus,
+        "consensus_pct": {k: pct(v, distinct) for k, v in sorted(consensus.items())},
         "status": status,
         "unique": unique,
         "pairs": pairs,
