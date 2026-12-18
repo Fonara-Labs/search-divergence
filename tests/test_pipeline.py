@@ -53,6 +53,18 @@ class TestPublishedNumbers(unittest.TestCase):
         # the headline replicates within 2 points
         self.assertLess(abs(100 * 761 / 1017 - 100 * 795 / 1040), 2.0)
 
+    def test_2026_12_18_trio(self):
+        s = analyze.analyze(_load("2026-12-18"), ["brave", "exa", "tavily"])
+        self.assertEqual(s["distinct_urls"], 1127)
+        self.assertEqual(s["consensus"], {"1": 956, "2": 133, "3": 38})
+        self.assertEqual(s["mean_distinct_per_query"], 25.0)
+        self.assertEqual(
+            {b: v["unique_pct_of_own"] for b, v in s["unique"].items()},
+            {"brave": 63.9, "exa": 72.0, "tavily": 78.9},
+        )
+        self.assertEqual(s["pairs"]["exa|tavily"]["mean_jaccard"], 0.062)
+        self.assertEqual(s["status"]["brave"]["failed"], 0)
+
     def test_2026_11_02_four_backends(self):
         s = analyze.analyze(_load("2026-11-02"))
         self.assertEqual(s["distinct_urls"], 1098)

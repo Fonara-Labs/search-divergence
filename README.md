@@ -3,20 +3,20 @@
 **How much do independent web-search backends actually agree?**
 
 We ran 45 queries through three production search APIs on the same day, took the top 10
-results from each, normalised the URLs, and joined the sets. Two runs, one week apart.
+results from each, normalised the URLs, and joined the sets. Three runs across seven weeks.
 
-The answer, both times: **about 75% of what a search backend returns is returned by no
-other backend.** Three credible engines, same query, same day, agree on roughly 6–7% of
-their results. An agent using one of them sees about a quarter of the candidate set that
-is actually reachable.
+The answer each time: **roughly 75–85% of what a search backend returns is returned by no
+other backend.** Three credible engines, same query, same day, agree on only 3–7% of their
+results. An agent using one of them sees about a quarter of the candidate set that is
+actually reachable.
 
-| | 2026-10-29 | 2026-11-02 |
-|---|---|---|
-| Distinct URLs (45 queries) | **1,040** | **1,017** |
-| Returned by all 3 backends | 5.9% | 7.1% |
-| Returned by 2 of 3 | 17.7% | 18.1% |
-| **Returned by exactly 1** | **76.4%** | **74.8%** |
-| Mean distinct URLs per query | 23.1 | 22.6 |
+| | 2026-10-29 | 2026-11-02 | 2026-12-18 |
+|---|---|---|---|
+| Distinct URLs (45 queries) | **1,040** | **1,017** | **1,127** |
+| Returned by all 3 backends | 5.9% | 7.1% | 3.4% |
+| Returned by 2 of 3 | 17.7% | 18.1% | 11.8% |
+| **Returned by exactly 1** | **76.4%** | **74.8%** | **84.8%** |
+| Mean distinct URLs per query | 23.1 | 22.6 | 25.0 |
 
 Any single backend returns 10 results. The three-way merge returns ~23. That gap is the
 whole argument for querying several backends and showing the caller where they disagree.
@@ -42,10 +42,11 @@ it means running the join yourself and publishing the join key. So:
 |---|---|---|---|
 | [`2026-10-29`](datasets/2026-10-29/) | brave, exa, tavily, firecrawl | 1,040 (trio) | First run. Firecrawl failed 45/45 — internal adapter bug, documented in the report. |
 | [`2026-11-02`](datasets/2026-11-02/) | brave, exa, tavily, firecrawl | 1,017 (trio) · 1,098 (all four) | Re-run with the fixed adapter. Trio replication, plus the four-backend test that retired Firecrawl as a voting backend. |
+| [`2026-12-18`](datasets/2026-12-18/) | brave, exa, tavily | 1,127 (trio) | Third dated point, same instrument. 0 errors; single-source share widened to 84.8%. |
 
-Each dataset contains `raw.json` (one record per query × backend), `summary-trio.json` and
-`summary-all-backends.json` (the computed matrix, restricted to the trio and to every
-backend present), and `findings.md`, the public record of that run.
+Each dataset contains `raw.json` (one record per query × backend), `summary.json` (the
+computed matrix for the backends in that run — older runs also carry `summary-trio.json`
+and `summary-all-backends.json`), and `findings.md`, the public record of that run.
 
 ## Reproduce
 

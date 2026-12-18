@@ -1,0 +1,31 @@
+{
+ "purpose": "Third dated point in the series: same instrument, same trio, one sitting, no changes.",
+ "pacing": "none",
+ "backends_attempted": [
+  "brave",
+  "exa",
+  "tavily"
+ ],
+ "engine_params": "fixed adapter defaults in src/run.py (top-10, Exa type=auto, Tavily search_depth=basic)",
+ "notes": [
+  "No errors: 135/135 records returned results.",
+  "Brave returned 7 results on one query ('langchain python documentation'); all other records returned 10.",
+  "Spend was not metered by the harness; keys were the operator's existing provider keys.",
+  "Headline moved materially: single-source share 74.8% (2026-11-02) -> 84.8%."
+ ],
+ "date": "2026-12-18",
+ "queries": 45,
+ "depth": 10,
+ "locale": "provider default, single region",
+ "instrument": "queries/queries-v1.json",
+ "records": 135,
+ "records_with_results": 135,
+ "errors": 0,
+ "consensus_trio": {
+  "1": 956,
+  "2": 133,
+  "3": 38
+ },
+ "distinct_urls_trio": 1127,
+ "analyzer": "src/analyze.py"
+}
